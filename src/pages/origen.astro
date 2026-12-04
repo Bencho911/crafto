@@ -1,0 +1,152 @@
+---
+import Base from "../layouts/Base.astro";
+import Img from "../components/Img.astro";
+import { ferias } from "../data/content";
+import { fibras } from "../data/site";
+import { m } from "../lib/img";
+
+const materiales = [
+  { t: "Fique", d: `La fibra principal. Se teje a mano y se trabaja en ${fibras.length} colores.` },
+  { t: "Yaré y guadua", d: "Fibras y cañas que dan otras tramas y otros tonos a algunas piezas." },
+  { t: "Yute", d: "En tela estampada y bordada a mano, para los cuadros y objetos." },
+  { t: "Roble", d: "Piezas torneadas con acabado mate en bases y remates." },
+  { t: "Alambre", d: "Una estructura liviana con pintura electrostática sostiene cada tejido." },
+];
+const manos = [
+  { k: "cb9fa845", alt: "Artesana de espaldas que recorta con tijeras el borde de una pieza tejida", pie: "Los bordes se rematan con tijera." },
+  { k: "18fd4b16", alt: "Artesano con guantes que mide con cinta la estructura de alambre de una lámpara", pie: "La estructura se arma y se mide en alambre." },
+  { k: "b0abe2f4", alt: "Artesana que ajusta las capas tejidas de una lámpara colgante de gran formato", pie: "Cada capa se ajusta a mano." },
+];
+---
+<Base
+  title="Origen: el taller de Crafto en Armenia, Quindío"
+  description="En Crafto reunimos el talento de artesanos que transforman materiales nobles en piezas con carácter. Conoce el taller, los materiales y las ferias donde hemos estado."
+  ground="dia"
+  image={m("82e99c6c").id}
+>
+  <header class="wrap page-top ori__head" data-set-ground="dia">
+    <h1 class="t-1" data-lines="load">Hecho a mano en Armenia, Quindío</h1>
+    <p class="lede">En Crafto reunimos el talento de artesanos que transforman materiales nobles en piezas con carácter, creadas para trascender el tiempo.</p>
+  </header>
+
+  <figure class="wrap ori__taller">
+    <div class="foto" data-reveal>
+      <Img k="82e99c6c" ratio={16 / 9} alt="El taller de Crafto: artesanos trabajando entre lámparas tejidas" sizes="92vw" eager data-parallax="0.06" />
+    </div>
+    <figcaption>El taller, en la vereda El Caimo.</figcaption>
+  </figure>
+
+  <section class="section wrap ori__dos" data-set-ground="dia">
+    <h2 class="t-2" data-lines>El taller es el corazón de Crafto</h2>
+    <div class="prose">
+      <p class="lede" style="max-width: none;">Es el lugar donde la dedicación, la precisión y el trabajo artesanal se convierten en piezas con identidad.</p>
+      <p class="soft">Cada colección nace del respeto por el oficio y la belleza de lo auténtico. Cada pieza es el resultado de un oficio transmitido por generaciones y de una mirada contemporánea del diseño.</p>
+      <p class="soft">Crafto existe para quienes encuentran el lujo en la autenticidad.</p>
+    </div>
+  </section>
+
+  <section class="section" data-set-ground="noche">
+    <div class="wrap">
+      <h2 class="t-1 ori__titulo" data-lines>La esencia hecha a mano</h2>
+      <div class="ori__manos">
+        {manos.map((x) => (
+          <figure>
+            <div class="foto" data-reveal><Img k={x.k} ratio={4 / 5} alt={x.alt} sizes="(min-width: 900px) 30vw, 92vw" /></div>
+            <figcaption>{x.pie}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" data-set-ground="dia">
+    <div class="wrap ori__mat">
+      <div class="ori__mat-head">
+        <h2 class="t-2" data-lines>Materiales que trascienden el tiempo</h2>
+        <figure class="foto" data-reveal><Img k="5adc521f" ratio={4 / 3} alt="Madejas de fique natural apiladas" sizes="(min-width: 900px) 40vw, 92vw" data-parallax="0.05" /></figure>
+      </div>
+      <dl class="deflist">
+        {materiales.map((x) => (
+          <div>
+            <dt class="t-3">{x.t}</dt>
+            <dd>{x.d}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" data-set-ground="noche">
+    <div class="wrap">
+      <h2 class="t-2 ori__titulo" data-lines>Nuestra trayectoria en escenarios de diseño</h2>
+      <div class="ori__ferias">
+        {ferias.map((f) => (
+          <article class="ori__feria">
+            <header>
+              <h3 class="t-3">{f.nombre}</h3>
+              <p class="soft">{f.lugar}. <span class="num">{f.anios}</span></p>
+            </header>
+            <div class="ori__tira" data-drift role="group" aria-label={`Fotos de ${f.nombre}`}>
+              <div class="ori__pista">
+                {f.fotos.map((k, i) => (
+                  <figure class="foto">
+                    <Img k={k} ratio={4 / 3} alt={`Puesto de Crafto en ${f.nombre}, foto ${i + 1} de ${f.fotos.length}`} sizes="(min-width: 900px) 22vw, 70vw" max={900} />
+                  </figure>
+                ))}
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap ori__cta" data-set-ground="dia">
+    <h2 class="t-1" data-lines>Ven a ver cómo se tejen</h2>
+    <p class="lede">El showroom queda en el mismo lugar que el taller. Atendemos con cita previa.</p>
+    <div class="btns">
+      <a class="btn" href="/contacto/">Agendar una visita</a>
+      <a class="btn btn--ghost" href="/coleccion/">Ver la colección</a>
+    </div>
+  </section>
+</Base>
+
+<style is:global>
+  .ori__head { display: grid; gap: 2rem; padding-bottom: clamp(2.5rem, 6vw, 5rem); }
+  .ori__head h1 { max-width: 13ch; }
+  .ori__head .lede { max-width: 40ch; }
+  .ori__taller .foto { aspect-ratio: 16 / 9; }
+  .ori__dos { display: grid; gap: 2rem; }
+  .ori__dos h2 { max-width: 13ch; }
+  .ori__titulo { max-width: 15ch; margin-bottom: clamp(2.5rem, 6vw, 5rem); }
+  .ori__manos { display: grid; gap: 2rem 1.5rem; }
+  .ori__manos .foto { aspect-ratio: 4 / 5; }
+  .ori__mat { display: grid; gap: clamp(2.5rem, 6vw, 5rem); }
+  .ori__mat-head { display: grid; gap: 2.5rem; align-content: start; }
+  .ori__mat-head h2 { max-width: 13ch; }
+  .ori__mat-head .foto { aspect-ratio: 4 / 3; }
+  .ori__mat .deflist { align-self: start; }
+  .ori__mat .deflist dd { max-width: 44ch; }
+  .ori__ferias { display: grid; gap: clamp(3rem, 7vw, 5.5rem); }
+  .ori__feria { display: grid; gap: 1.5rem; }
+  .ori__feria h3 { font-family: var(--font-display); font-weight: 300; }
+  /* Tira de fotos: se desliza con el dedo; con ratón se mueve sola al bajar la página (data-drift) */
+  .ori__tira { overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: var(--side); margin-inline: calc(var(--side) * -1); scrollbar-width: none; }
+  .ori__tira::-webkit-scrollbar { display: none; }
+  .ori__tira.is-drift { overflow: clip; }
+  .ori__tira.is-drift .ori__pista { will-change: transform; }
+  .ori__pista { display: flex; gap: 1rem; width: max-content; padding-inline: var(--side); }
+  .ori__pista .foto { flex: none; width: min(70vw, 20rem); aspect-ratio: 4 / 3; scroll-snap-align: start; }
+  .ori__cta { display: grid; gap: 1.5rem; justify-items: start; }
+  .ori__cta h2 { max-width: 12ch; }
+  @media (min-width: 900px) {
+    .ori__head { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: end; }
+    .ori__dos { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 4rem; }
+    .ori__manos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .ori__manos figure:nth-child(2) { margin-top: 22%; }
+    .ori__mat { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+    .ori__feria { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); align-items: start; gap: 3rem; }
+    .ori__tira { margin-inline: 0 calc(var(--side) * -1); scroll-padding-inline: 0; }
+    .ori__pista { padding-inline: 0 var(--side); }
+  }
+</style>

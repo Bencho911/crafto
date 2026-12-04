@@ -1,0 +1,275 @@
+---
+import Base from "../../layouts/Base.astro";
+import Pieza from "../../components/Pieza.astro";
+import { site, productos, tipos, precio, conIva, coloresOrdenados, etiquetaVariante, altPieza, wa, type Producto, type Variante } from "../../data/site";
+import { fill } from "../../lib/img";
+
+export function getStaticPaths() {
+  return productos.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props as { p: Producto };
+
+const tipo = tipos.find((t) => t.id === p.type)!;
+const colores = coloresOrdenados(p);
+const colorInicial = colores.find((c) => c.name.toLowerCase() === (p.defaultColor || "").toLowerCase()) ?? colores[0] ?? null;
+const fotoInicial = colorInicial?.img ?? p.images[0].id;
+const miniaturas = colores.length === 0 && p.images.length > 1 ? p.images : [];
+const grande = (id: string) => fill(id, 1100, 1100);
+
+const entrega = (v: Variante) =>
+  p.unavailable
+    ? "No disponible por ahora. Escríbenos y te avisamos cuando vuelva."
+    : v.stock
+      ? `Entrega inmediata: ${v.stock.units} ${v.stock.units === 1 ? "unidad disponible" : "unidades disponibles"}${v.stock.color ? ` en color ${v.stock.color}` : ""}.`
+      : `Se teje por pedido: ${site.leadTime}.`;
+
+const variantes = p.variants.map((v) => ({
+  label: etiquetaVariante(v),
+  precio: precio(v.price),
+  size: v.size,
+  includes: v.includes || p.includes,
+  entrega: entrega(v),
+  img: v.img ? grande(v.img) : null,
+}));
+const v0 = variantes[0];
+const multi = p.variants.length > 1;
+const leyendaVariante = p.type === "accesorio" ? "Modelo" : "Tamaño";
+const nombreCompleto = `${p.typeLabel} ${p.name}`;
+const articulo = p.type === "aplique" || p.type === "objeto" || p.type === "accesorio" ? "el" : "la";
+const base = p.type === "objeto" || p.type === "accesorio" ? p.name : `${p.typeLabel.toLowerCase()} ${p.name}`;
+const datos = { variantes, base, articulo, multi, leyenda: leyendaVariante.toLowerCase(), cambiaFoto: colores.length === 0, alt: altPieza(p, ""), tel: site.phoneE164 };
+const mensaje = (color?: string | null) =>
+  `Hola, quiero comprar ${articulo} ${base}${multi ? `, ${leyendaVariante.toLowerCase()} ${v0.label.toLowerCase()}` : ""}${color ? `, color ${color.toLowerCase()}` : ""}. ¿Me confirman disponibilidad y entrega?`;
+
+const mismos = productos.filter((x) => x.type === p.type && x.slug !== p.slug);
+const i0 = productos.filter((x) => x.type === p.type).findIndex((x) => x.slug === p.slug);
+const relacionadas = mismos.length ? Array.from({ length: Math.min(4, mismos.length) }, (_, i) => mismos[(i0 + i) % mismos.length]) : [];
+
+const descripcion = `${nombreCompleto}: ${v0.size}. ${p.materials} ${precio(p.price)} con IVA incluido.`.replace(/\s+/g, " ");
+const url = `${site.url}/coleccion/${p.slug}/`;
+const jsonld = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: nombreCompleto,
+    image: p.images.slice(0, 4).map((im) => fill(im.id, 1200, 1200)),
+    description: `${v0.size}. ${p.materials}`.trim(),
+    category: p.typeLabel,
+    brand: { "@type": "Brand", name: "Crafto" },
+    offers: {
+      "@type": multi ? "AggregateOffer" : "Offer",
+      priceCurrency: "COP",
+      ...(multi ? { lowPrice: conIva(p.price), highPrice: conIva(p.priceMax), offerCount: p.variants.length } : { price: conIva(p.price) }),
+      availability: `https://schema.org/${p.unavailable ? "OutOfStock" : p.inStock ? "InStock" : "MadeToOrder"}`,
+      url,
+    },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Colección", item: `${site.url}/coleccion/` },
+      { "@type": "ListItem", position: 2, name: tipo.label, item: `${site.url}/coleccion/?tipo=${p.type}` },
+      { "@type": "ListItem", position: 3, name: p.name, item: url },
+    ],
+  },
+];
+---
+<Base title={`${nombreCompleto}, tejida a mano`.replace("Objeto ", "").replace("Accesorio ", "")} description={descripcion} ground="dia" image={fotoInicial} jsonld={jsonld} waText={mensaje(colorInicial?.name)}>
+  <article class="wrap page-top ficha">
+    <div class="ficha__galeria">
+      <div class="tile ficha__stage" data-stage style={`view-transition-name: pieza-${p.slug}`}>
+        <img class="is-on" src={grande(fotoInicial)} width="1100" height="1100" alt={altPieza(p, colorInicial?.name)} fetchpriority="high" decoding="async" data-sway={p.type === "colgante" ? "0.6" : undefined} />
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1100" height="1100" alt="" />
+      </div>
+      {miniaturas.length > 0 && (
+        <div class="ficha__minis" role="group" aria-label="Más fotos">
+          {miniaturas.map((im, i) => (
+            <button type="button" class="tile" data-mini={grande(im.id)} aria-pressed={i === 0 ? "true" : "false"} aria-label={`Foto ${i + 1} de ${miniaturas.length}`}>
+              <img src={fill(im.id, 200, 200)} width="200" height="200" alt="" loading="lazy" decoding="async" />
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+
+    <div class="ficha__info">
+      <nav class="small soft ficha__ruta" aria-label="Ruta">
+        <a class="link" href="/coleccion/">Colección</a>
+        <span aria-hidden="true">/</span>
+        <a class="link" href={`/coleccion/?tipo=${p.type}`}>{tipo.label}</a>
+      </nav>
+      <div>
+        <h1 class="t-1">{p.name}</h1>
+        <p class="ficha__tipo soft">{p.typeLabel}</p>
+      </div>
+      <div class="ficha__precio">
+        <p><span class="num" data-precio>{v0.precio}</span> <span class="small soft">IVA incluido</span></p>
+        <p class="ficha__entrega" data-entrega>{v0.entrega}</p>
+      </div>
+
+      {colores.length > 0 && (
+        <fieldset class="ficha__opcion" data-colores>
+          <legend class="label">Color del fique: <span data-color-nombre>{colorInicial!.name}</span></legend>
+          <div class="swatches">
+            {colores.map((c) => (
+              <label class="swatch" style={`--c:${c.hex}`}>
+                <input type="radio" name="color" value={c.name} data-img={grande(c.img)} checked={c.name === colorInicial!.name} autocomplete="off" />
+                <span class="swatch__dot" aria-hidden="true"></span>
+                <span class="sr">{c.name}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      )}
+
+      {multi && (
+        <fieldset class="ficha__opcion" data-variantes>
+          <legend class="label">{leyendaVariante}</legend>
+          <div class="chips">
+            {variantes.map((v, i) => (
+              <label class="chip">
+                <input type="radio" name="variante" value={i} checked={i === 0} autocomplete="off" />
+                {v.label}
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      )}
+
+      <div class="ficha__comprar">
+        <div class="btns">
+          <a class="btn" href={wa(mensaje(colorInicial?.name))} target="_blank" rel="noopener" data-comprar>Comprar con asesor</a>
+          <a class="btn btn--ghost" href={`/contacto/?pieza=${encodeURIComponent(p.name)}`}>Cotizar para un proyecto</a>
+        </div>
+        <p class="small soft">Un asesor confirma por WhatsApp la disponibilidad, la entrega y la forma de pago.</p>
+      </div>
+
+      <dl class="ficha__datos">
+        <div><dt>Medidas</dt><dd data-medidas>{v0.size}</dd></div>
+        {p.sizeNotes.length > 0 && <div><dt>Detalle de medidas</dt><dd>{p.sizeNotes.map((s) => <span>{s}</span>)}</dd></div>}
+        {p.materials && <div><dt>Materiales</dt><dd>{p.materials}</dd></div>}
+        {v0.includes && <div><dt>Incluye</dt><dd data-incluye>{v0.includes}</dd></div>}
+        <div><dt>Envío</dt><dd>El costo depende del destino. Te lo confirmamos antes de cerrar el pedido.</dd></div>
+        {p.customizable && <div><dt>A la medida</dt><dd>Esta pieza se puede personalizar en tamaño y color. <a class="link" href="/a-la-medida/">Cómo funciona</a></dd></div>}
+      </dl>
+    </div>
+  </article>
+
+  {relacionadas.length > 0 && (
+    <section class="section wrap">
+      <div class="head">
+        <h2 class="t-2" data-lines>Otras {tipo.label.toLowerCase().startsWith("de ") ? `lámparas ${tipo.label.toLowerCase()}` : tipo.label.toLowerCase()}</h2>
+        <a class="link" href={`/coleccion/?tipo=${p.type}`}>Ver todas</a>
+      </div>
+      <div class="ficha__rel">
+        {relacionadas.map((r) => <Pieza p={r} sizes="(min-width: 900px) 23vw, 46vw" />)}
+      </div>
+    </section>
+  )}
+
+  <script type="application/json" id="ficha-datos" set:html={JSON.stringify(datos)} />
+</Base>
+
+<style is:global>
+  .ficha { display: grid; gap: clamp(2rem, 5vw, 5rem); padding-top: calc(var(--header-h) + 1rem); }
+  .ficha__stage { width: 100%; }
+  .ficha__stage img { opacity: 0; transition: opacity 0.25s ease; }
+  .ficha__stage img.is-on { opacity: 1; }
+  .ficha__minis { display: flex; gap: 0.6rem; margin-top: 0.75rem; }
+  .ficha__minis button { width: 4.5rem; box-shadow: inset 0 0 0 1px var(--line); transition: box-shadow 0.2s ease; }
+  .ficha__minis button[aria-pressed="true"] { box-shadow: inset 0 0 0 1.5px var(--fg); }
+  .ficha__info { display: grid; gap: 2rem; align-content: start; }
+  .ficha__ruta { display: flex; gap: 0.6rem; }
+  .ficha__tipo { margin-top: 0.4rem; }
+  .ficha__precio { display: grid; gap: 0.35rem; }
+  .ficha__precio [data-precio] { font: 300 var(--step-3)/1 var(--font-display); }
+  .ficha__entrega { color: var(--soft); }
+  .ficha__opcion { display: grid; gap: 0.9rem; }
+  .ficha__opcion .swatches { margin: 0; gap: 0.6rem; }
+  .ficha__opcion .swatch { width: auto; padding: 0.25rem; }
+  .ficha__comprar { display: grid; gap: 0.9rem; }
+  .ficha__datos { margin: 0; border-top: 1px solid var(--line); }
+  .ficha__datos > div { display: grid; gap: 0.25rem 2rem; padding-block: 1.1rem; border-bottom: 1px solid var(--line); }
+  .ficha__datos dt { font: 600 var(--step--1)/1.5 var(--font-text); color: var(--soft); padding-top: 0.2rem; }
+  .ficha__datos dd { margin: 0; }
+  .ficha__datos dd span { display: block; }
+  .ficha__rel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 1rem; }
+  @media (min-width: 640px) {
+    .ficha__datos > div { grid-template-columns: 9rem 1fr; }
+  }
+  @media (min-width: 900px) {
+    .ficha { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: start; }
+    .ficha__galeria { position: sticky; top: calc(var(--header-h) + 0.5rem); }
+    .ficha__stage { width: min(100%, calc(100svh - var(--header-h) - 2rem)); margin-inline: auto; }
+    .ficha__info { padding-top: clamp(1rem, 4vw, 3.5rem); }
+    .ficha__rel { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.75rem; }
+  }
+</style>
+
+<script>
+  const datos = JSON.parse(document.getElementById("ficha-datos")!.textContent!);
+  const stage = document.querySelector<HTMLElement>("[data-stage]")!;
+  const capas = Array.from(stage.querySelectorAll("img"));
+  const comprar = document.querySelector<HTMLAnchorElement>("[data-comprar]")!;
+  const flotante = document.querySelector<HTMLAnchorElement>(".wa-float");
+  const estado = { color: (document.querySelector<HTMLInputElement>('input[name="color"]:checked')?.value ?? null) as string | null, v: 0 };
+  let actual = 0;
+  let turno = 0;
+
+  /* Cambia la foto con un fundido corto; si llega otra elección antes de cargar, gana la última */
+  function foto(src: string, alt: string) {
+    const mio = ++turno;
+    const pre = new Image();
+    pre.onload = () => {
+      if (mio !== turno) return;
+      const sig = 1 - actual;
+      capas[sig].src = src;
+      capas[sig].alt = alt;
+      capas[sig].classList.add("is-on");
+      capas[actual].classList.remove("is-on");
+      capas[actual].alt = "";
+      actual = sig;
+    };
+    pre.src = src;
+  }
+
+  function actualizar() {
+    const v = datos.variantes[estado.v];
+    const set = (sel: string, txt: string) => { const el = document.querySelector(sel); if (el) el.textContent = txt; };
+    set("[data-precio]", v.precio);
+    set("[data-entrega]", v.entrega);
+    set("[data-medidas]", v.size);
+    set("[data-incluye]", v.includes);
+    if (estado.color) set("[data-color-nombre]", estado.color);
+    const texto = `Hola, quiero comprar ${datos.articulo} ${datos.base}${datos.multi ? `, ${datos.leyenda} ${v.label.toLowerCase()}` : ""}${estado.color ? `, color ${estado.color.toLowerCase()}` : ""}. ¿Me confirman disponibilidad y entrega?`;
+    const href = `https://wa.me/${datos.tel}?text=${encodeURIComponent(texto)}`;
+    comprar.href = href;
+    if (flotante) flotante.href = href;
+  }
+
+  document.querySelector("[data-colores]")?.addEventListener("change", (e) => {
+    const input = e.target as HTMLInputElement;
+    estado.color = input.value;
+    foto(input.dataset.img!, `${datos.alt}, color ${input.value.toLowerCase()}`);
+    actualizar();
+  });
+  document.querySelector("[data-variantes]")?.addEventListener("change", (e) => {
+    estado.v = Number((e.target as HTMLInputElement).value);
+    const v = datos.variantes[estado.v];
+    if (datos.cambiaFoto && v.img) foto(v.img, `${datos.alt}, ${v.label.toLowerCase()}`);
+    actualizar();
+  });
+  const minis = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-mini]"));
+  minis.forEach((b) => b.addEventListener("click", () => {
+    minis.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    foto(b.dataset.mini!, datos.alt);
+  }));
+
+  /* Si el navegador restauró una elección anterior, la ficha se pone al día */
+  const colorMarcado = document.querySelector<HTMLInputElement>('input[name="color"]:checked');
+  const varianteMarcada = document.querySelector<HTMLInputElement>('input[name="variante"]:checked');
+  if (varianteMarcada) estado.v = Number(varianteMarcada.value);
+  if (colorMarcado) estado.color = colorMarcado.value;
+  actualizar();
+</script>

@@ -1,0 +1,46 @@
+---
+import { nav, site, wa } from "../data/site";
+---
+<footer class="footer" data-ground="noche">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <p class="t-3" style="font-family: var(--font-display); max-width: 16ch;">Una idea. Una conversación. Una pieza hecha para ti.</p>
+        <p style="margin-top: 1.75rem;"><a class="btn" href="/contacto/">Cotizar un proyecto</a></p>
+      </div>
+      <nav aria-label="Pie de página">
+        <h2>Sitio</h2>
+        <ul>
+          {nav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
+        </ul>
+      </nav>
+      <div>
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href={wa()} target="_blank" rel="noopener">WhatsApp {site.phone}</a></li>
+          <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+          <li>
+            <address>
+              <a href={site.mapUrl} target="_blank" rel="noopener">{site.address.street}<br />{site.address.city}, {site.address.region}</a>
+            </address>
+          </li>
+          <li class="soft">{site.hours}</li>
+          <li class="soft">{site.appointment}</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Síguenos</h2>
+        <ul>
+          <li><a href={site.instagram} target="_blank" rel="noopener">Instagram {site.instagramHandle}</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__mark" aria-hidden="true">
+      {"Crafto".split("").map((l) => <span>{l}</span>)}
+    </p>
+    <div class="footer__legal">
+      <span>© {new Date().getFullYear()} {site.legalName}. {site.address.city}, {site.address.region}, {site.address.country}.</span>
+      <a class="link" href="/politica-de-datos/">Política de tratamiento de datos</a>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,73 @@
+---
+/*
+  BORRADOR. Este texto resume cómo funciona hoy el sitio y lo que exige la Ley 1581 de 2012.
+  Crafto debe revisarlo con su asesor legal y completar lo marcado antes de publicar.
+  Mientras tanto la página no se indexa (noindex).
+*/
+import Base from "../layouts/Base.astro";
+import { site, wa } from "../data/site";
+---
+<Base
+  title="Política de tratamiento de datos personales"
+  description="Cómo usa Crafto los datos que nos das al pedir una cotización y cómo puedes consultarlos, corregirlos o pedir que los eliminemos."
+  ground="dia"
+  noindex
+>
+  <article class="wrap page-top pol" data-set-ground="dia">
+    <h1 class="t-2" data-lines="load">Política de tratamiento de datos personales</h1>
+
+    <p class="pol__aviso" role="note">
+      <strong>Borrador.</strong> Crafto debe revisar este texto con su asesor legal y completar los datos marcados como «por completar» antes de publicar el sitio.
+    </p>
+
+    <div class="prose pol__texto">
+      <h2 class="t-4">Quién responde por tus datos</h2>
+      <p>
+        {site.legalName} (<mark>razón social y NIT: por completar</mark>), con domicilio en {site.address.street}, {site.address.city}, {site.address.region}, {site.address.country}.
+        Correo: <a class="link" href={`mailto:${site.email}`}>{site.email}</a>. Teléfono y WhatsApp: <a class="link" href={wa()} target="_blank" rel="noopener">{site.phone}</a>.
+      </p>
+
+      <h2 class="t-4">Qué datos recibimos</h2>
+      <p>Los que tú nos escribes al pedir una cotización: tu nombre, tu ciudad, el tipo de espacio, la pieza que te interesa y tu mensaje. Si nos escribes por WhatsApp o por correo, también recibimos tu número o tu dirección de correo.</p>
+
+      <h2 class="t-4">Cómo llegan a nosotros</h2>
+      <p>El formulario de este sitio no guarda tus datos ni los envía a un servidor: arma el mensaje y lo abre en WhatsApp o en tu correo para que tú lo envíes desde tu propia cuenta. Este sitio no usa cookies de seguimiento ni herramientas de analítica.</p>
+
+      <h2 class="t-4">Para qué los usamos</h2>
+      <p>Para responder tu solicitud, preparar la cotización y coordinar contigo la fabricación, el pago y la entrega de tu pedido. No vendemos tus datos ni los usamos para enviarte publicidad sin tu permiso. Solo los compartimos con quienes intervienen en tu pedido, por ejemplo la empresa de transporte que lo entrega.</p>
+
+      <h2 class="t-4">Tus derechos</h2>
+      <p>Según la Ley 1581 de 2012, puedes:</p>
+      <ul>
+        <li>Conocer, actualizar y corregir tus datos.</li>
+        <li>Pedir prueba de la autorización que nos diste.</li>
+        <li>Saber cómo hemos usado tus datos.</li>
+        <li>Revocar la autorización o pedir que eliminemos tus datos.</li>
+        <li>Consultar tus datos sin costo.</li>
+        <li>Presentar una queja ante la Superintendencia de Industria y Comercio.</li>
+      </ul>
+
+      <h2 class="t-4">Cómo ejercerlos</h2>
+      <p>
+        Escríbenos a <a class="link" href={`mailto:${site.email}`}>{site.email}</a> o al WhatsApp {site.phone} y cuéntanos qué necesitas.
+        Respondemos las consultas en un máximo de 10 días hábiles y los reclamos en un máximo de 15 días hábiles, como lo establece la ley.
+      </p>
+
+      <h2 class="t-4">Por cuánto tiempo</h2>
+      <p>Conservamos tus datos mientras dure la relación comercial contigo y durante el tiempo que la ley nos obligue a guardarlos.</p>
+
+      <h2 class="t-4">Vigencia</h2>
+      <p>Esta política rige desde <mark>fecha: por completar</mark>. Si la cambiamos, publicaremos aquí la versión nueva.</p>
+    </div>
+  </article>
+</Base>
+
+<style is:global>
+  .pol { display: grid; gap: clamp(1.75rem, 4vw, 3rem); padding-bottom: clamp(4rem, 9vw, 8rem); }
+  .pol h1 { max-width: 18ch; }
+  .pol__aviso { max-width: 62ch; padding: 1rem 1.25rem; border-left: 3px solid var(--accent); background: var(--raise); }
+  .pol__texto h2 { font-family: var(--font-display); margin-top: 2.2em; }
+  .pol__texto ul { padding-left: 1.2em; list-style: disc; }
+  .pol__texto li + li { margin-top: 0.35em; }
+  .pol__texto mark { background: color-mix(in oklab, var(--ambar) 38%, transparent); color: inherit; padding: 0.05em 0.3em; }
+</style>

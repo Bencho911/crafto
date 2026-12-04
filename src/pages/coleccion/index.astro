@@ -1,0 +1,132 @@
+---
+import Base from "../../layouts/Base.astro";
+import Pieza from "../../components/Pieza.astro";
+import { productos, tipos } from "../../data/site";
+
+const cuenta = (id: string) => productos.filter((p) => p.type === id).length;
+const enStock = productos.filter((p) => p.inStock).length;
+---
+<Base
+  title="Colección de lámparas tejidas a mano"
+  description={`${productos.length} lámparas colgantes, de piso, de mesa, apliques y objetos tejidos a mano en fique, yaré y yute. Precios con IVA incluido.`}
+  ground="dia"
+>
+  <header class="wrap page-top cat__head">
+    <h1 class="t-1" data-lines="load">Colección</h1>
+    <p class="lede">{productos.length} piezas tejidas a mano en Armenia, Quindío. Precios con IVA incluido.</p>
+  </header>
+
+  <div class="wrap cat__bar">
+    <div class="chips" role="group" aria-label="Filtrar por tipo de pieza">
+      <button class="chip" type="button" aria-pressed="true" data-filtro="todas">Todas <small class="num">{productos.length}</small></button>
+      {tipos.map((t) => (
+        <button class="chip" type="button" aria-pressed="false" data-filtro={t.id}>{t.label} <small class="num">{cuenta(t.id)}</small></button>
+      ))}
+    </div>
+    <button class="chip" type="button" aria-pressed="false" data-stock>Entrega inmediata <small class="num">{enStock}</small></button>
+  </div>
+  <p class="wrap small soft cat__cuenta" aria-live="polite" data-cuenta></p>
+
+  <section class="wrap cat__grid" data-grid aria-label="Piezas">
+    {productos.map((p, i) => <Pieza p={p} eager={i < 4} />)}
+  </section>
+  <p class="wrap cat__vacio" data-vacio hidden>
+    <button class="btn btn--ghost" type="button" data-sin-stock>Ver todas las piezas</button>
+    <button class="link" type="button" data-limpiar>Ver toda la colección</button>
+  </p>
+
+  <section class="section wrap cat__cta">
+    <h2 class="t-2" data-lines>¿Necesitas otro tamaño u otro color?</h2>
+    <p class="lede">Las piezas se pueden personalizar. Cuéntanos el espacio y te proponemos la medida.</p>
+    <p><a class="btn" href="/a-la-medida/">Encargar una pieza a la medida</a></p>
+  </section>
+</Base>
+
+<style is:global>
+  .cat__head { display: grid; gap: 1.5rem; padding-bottom: clamp(2rem, 5vw, 4rem); }
+  .cat__bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem 2rem; }
+  .cat__cuenta { margin-top: 1rem; min-height: 1.5em; }
+  .cat__cuenta.is-vacio { margin-top: 2.5rem; font-size: var(--step-1); line-height: 1.4; color: var(--fg); }
+  .cat__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 1rem; margin-top: clamp(1.5rem, 4vw, 3rem); }
+  .cat__grid .is-out { display: none !important; }
+  .cat__vacio { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; padding-block: 0.5rem 4rem; }
+  .cat__vacio[hidden] { display: none; }
+  .cat__cta { display: grid; gap: 1.5rem; justify-items: start; }
+  .cat__cta h2 { max-width: 16ch; }
+  @media (min-width: 700px) { .cat__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3.5rem 1.5rem; } }
+  @media (min-width: 1100px) { .cat__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4.5rem 1.75rem; } }
+</style>
+
+<script>
+  import gsap from "gsap";
+  import { Flip } from "gsap/Flip";
+  import { ScrollTrigger } from "gsap/ScrollTrigger";
+  gsap.registerPlugin(Flip, ScrollTrigger);
+
+  const grid = document.querySelector<HTMLElement>("[data-grid]")!;
+  const cards = Array.from(grid.children) as HTMLElement[];
+  const chips = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-filtro]"));
+  const chipStock = document.querySelector<HTMLButtonElement>("[data-stock]")!;
+  const cuenta = document.querySelector<HTMLElement>("[data-cuenta]")!;
+  const vacio = document.querySelector<HTMLElement>("[data-vacio]")!;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const sinStock = document.querySelector<HTMLButtonElement>("[data-sin-stock]")!;
+  // singular, plural y cómo se dice «todos»
+  const nombres: Record<string, [string, string, string]> = {
+    todas: ["pieza", "piezas", "todas las"],
+    colgante: ["lámpara colgante", "lámparas colgantes", "todas las"],
+    piso: ["lámpara de piso", "lámparas de piso", "todas las"],
+    mesa: ["lámpara de mesa", "lámparas de mesa", "todas las"],
+    aplique: ["aplique", "apliques", "todos los"],
+    objeto: ["objeto", "objetos", "todos los"],
+    accesorio: ["accesorio", "accesorios", "todos los"],
+  };
+
+  const url = new URLSearchParams(location.search);
+  let tipo = chips.some((c) => c.dataset.filtro === url.get("tipo")) ? url.get("tipo")! : "todas";
+  let stock = url.get("entrega") === "inmediata";
+
+  function aplicar(animar: boolean) {
+    const estado = animar && !reduce ? Flip.getState(cards) : null;
+    let n = 0;
+    cards.forEach((c) => {
+      const ok = (tipo === "todas" || c.dataset.type === tipo) && (!stock || c.dataset.stock === "1");
+      c.classList.toggle("is-out", !ok);
+      if (ok) n++;
+    });
+    chips.forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.filtro === tipo)));
+    chipStock.setAttribute("aria-pressed", String(stock));
+    const [una, varias, todas] = nombres[tipo];
+    const cola = stock ? " con entrega inmediata" : "";
+    vacio.hidden = n > 0;
+    sinStock.textContent = `Ver ${todas} ${varias}`;
+    cuenta.classList.toggle("is-vacio", n === 0);
+    cuenta.textContent = n === 0 ? `No hay ${varias}${cola} en este momento.` : tipo === "todas" && !stock ? "" : `${n} ${n === 1 ? una : varias}${cola}`;
+
+    const q = new URLSearchParams();
+    if (tipo !== "todas") q.set("tipo", tipo);
+    if (stock) q.set("entrega", "inmediata");
+    history.replaceState(null, "", q.size ? `?${q}` : location.pathname);
+
+    if (estado) {
+      Flip.from(estado, {
+        duration: 0.55,
+        ease: "power3.inOut",
+        absolute: true,
+        onEnter: (els) => gsap.fromTo(els, { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.45, ease: "power3.out" }),
+        onLeave: (els) => gsap.to(els, { opacity: 0, duration: 0.18 }),
+        onComplete: () => ScrollTrigger.refresh(),
+      });
+    } else {
+      ScrollTrigger.refresh();
+    }
+  }
+
+  chips.forEach((c) => c.addEventListener("click", () => { tipo = c.dataset.filtro!; aplicar(true); }));
+  chipStock.addEventListener("click", () => { stock = !stock; aplicar(true); });
+  // Los botones del estado vacío desaparecen al usarlos: el foco pasa al filtro que queda activo
+  const alFiltro = () => chips.find((c) => c.dataset.filtro === tipo)?.focus();
+  sinStock.addEventListener("click", () => { stock = false; aplicar(true); alFiltro(); });
+  document.querySelector("[data-limpiar]")?.addEventListener("click", () => { tipo = "todas"; stock = false; aplicar(true); alFiltro(); });
+  if (tipo !== "todas" || stock) aplicar(false);
+</script>

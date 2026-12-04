@@ -1,0 +1,34 @@
+---
+/* Foto recortada a una proporción, con varios anchos para que cada pantalla baje la que necesita. */
+import { m, fill, srcset, anchos } from "../lib/img";
+
+interface Props {
+  k?: string;                                   // clave corta de media.json
+  foto?: { id: string; w: number; h: number };  // o la foto completa
+  alt: string;
+  ratio?: number;                               // ancho / alto del recorte
+  sizes?: string;
+  max?: number;
+  eager?: boolean;
+  class?: string;
+  [attr: string]: any;
+}
+const { k, foto: f, alt, ratio: r, sizes = "100vw", max = 2000, eager = false, class: cls, ...rest } = Astro.props;
+const foto = f ?? m(k!);
+const ratio = r ?? (foto.w && foto.h ? foto.w / foto.h : 1);
+const ws = anchos(ratio, foto, max);
+const base = ws[Math.min(2, ws.length - 1)];
+---
+<img
+  src={fill(foto.id, base, base / ratio)}
+  srcset={srcset(foto.id, ratio, ws)}
+  sizes={sizes}
+  width={1200}
+  height={Math.round(1200 / ratio)}
+  alt={alt}
+  loading={eager ? "eager" : "lazy"}
+  fetchpriority={eager ? "high" : undefined}
+  decoding="async"
+  class={cls}
+  {...rest}
+/>

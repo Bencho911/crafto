@@ -1,0 +1,5322 @@
+[
+ {
+  "slug": "almacigo",
+  "name": "Almácigo",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1231634,
+  "priceMax": 1231634,
+  "variants": [
+   {
+    "label": null,
+    "price": 1231634,
+    "size": "52 cm ancho × 51 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_da219c63757c463c9c48e200f0fcd265~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_33a43f08e9994113806d35df283ca2fb~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_da219c63757c463c9c48e200f0fcd265~mv2.jpg"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_bee8b0345f964e67b42ae92c427ac5b3~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_e64646ee012c4d9cb2184f65499230d3~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_c96d6536b5104cc6a73c759a2db87617~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_d08aa3253a5e476a8be0a7f1ad7cc536~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_3048169fb6d3400aa28c5c967b6a3fdd~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_da219c63757c463c9c48e200f0fcd265~mv2.jpg",
+    "w": 939,
+    "h": 939
+   },
+   {
+    "id": "8911d6_33a43f08e9994113806d35df283ca2fb~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_bee8b0345f964e67b42ae92c427ac5b3~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_c96d6536b5104cc6a73c759a2db87617~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_e64646ee012c4d9cb2184f65499230d3~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_d08aa3253a5e476a8be0a7f1ad7cc536~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_3048169fb6d3400aa28c5c967b6a3fdd~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fique, 1 pieza torneada en roble acabado mate. Estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": true
+ },
+ {
+  "slug": "almacigo-caperuza-ceramica",
+  "name": "Almácigo caperuza cerámica",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1070151,
+  "priceMax": 1070151,
+  "variants": [
+   {
+    "label": null,
+    "price": 1070151,
+    "size": "45 cm ancho × 51 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_9d049d348a43449a9aea1758fb34b78b~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_64728bca2ae6465faf4e552a3ea07dc5~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_9d049d348a43449a9aea1758fb34b78b~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_184322e4a16d492a9065366fd7fe6c3e~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_1623c67e9ad54e5f862e80a1bcb9cf25~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_8866b5662f91461fb27ec8842ad86f01~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_fe7bb6b19c7c4e53a28ef1e7a15f7b2e~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_a2be8f9fcb74419a816a2fc3beb450f4~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_9d049d348a43449a9aea1758fb34b78b~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_8866b5662f91461fb27ec8842ad86f01~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_64728bca2ae6465faf4e552a3ea07dc5~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_184322e4a16d492a9065366fd7fe6c3e~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_fe7bb6b19c7c4e53a28ef1e7a15f7b2e~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_a2be8f9fcb74419a816a2fc3beb450f4~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_1623c67e9ad54e5f862e80a1bcb9cf25~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique. roble acabado mate. estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "arriero",
+  "name": "Arriero",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1080114,
+  "priceMax": 1080114,
+  "variants": [
+   {
+    "label": null,
+    "price": 1080114,
+    "size": "40 cm ancho × 38 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_07b179b03e2b4fd1820ff3e7938c5119~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_2f5b1f35414f4262a8d855bf48c99c32~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_07b179b03e2b4fd1820ff3e7938c5119~mv2.jpg"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_545af07d6ce24b05af49af4bfca45418~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_f33107c59e2a457eb0ad0deb8cb33202~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_4cb9330f2fc14f149d029f8fa1b067d2~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_56d3bd91b88d4899b4c258e63f299ee6~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_a627dc1ef2fa4a0ba1d6f6ff3c0640af~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_07b179b03e2b4fd1820ff3e7938c5119~mv2.jpg",
+    "w": 1254,
+    "h": 1136
+   },
+   {
+    "id": "8911d6_2f5b1f35414f4262a8d855bf48c99c32~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_545af07d6ce24b05af49af4bfca45418~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_f33107c59e2a457eb0ad0deb8cb33202~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_4cb9330f2fc14f149d029f8fa1b067d2~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_56d3bd91b88d4899b4c258e63f299ee6~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_a627dc1ef2fa4a0ba1d6f6ff3c0640af~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fique, 1 pieza torneada en roble acabado mate. Estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "buenavista",
+  "name": "Buenavista",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 897787,
+  "priceMax": 897787,
+  "variants": [
+   {
+    "label": null,
+    "price": 897787,
+    "size": "60 cm ancho × 75 cm alto",
+    "stock": {
+     "units": 1,
+     "color": "moreno"
+    },
+    "includes": "Portalámparas, cable textil color negro de 1 metro.",
+    "img": "8911d6_ecf84cfeefaa46bd8655ee0fae996dff~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_ecf84cfeefaa46bd8655ee0fae996dff~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color negro de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": true,
+  "aiNamed": false
+ },
+ {
+  "slug": "caimo",
+  "name": "Caimo",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1049804,
+  "priceMax": 1324294,
+  "variants": [
+   {
+    "label": "Mediano",
+    "price": 1049804,
+    "size": "40 cm ancho × 60 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro",
+    "img": "8911d6_87d26cb483184fe2923ff3beb8c80793~mv2.png"
+   },
+   {
+    "label": "Grande",
+    "price": 1324294,
+    "size": "50 cm ancho × 81 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_f92716d81f9940598eb5dabd05d778dc~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_41415996ea8746e2a03f2744ebd72c2a~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_5a9c550a1e49465e95f2492f02b8b42d~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_87d26cb483184fe2923ff3beb8c80793~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_c8d6f277e6774f01ad79d8aa574da7d6~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_09aede17481b466b9deb5d43669e4c97~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_06e5f9927488473f86b31a0f8a5b043f~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_d0fa80467d754ae7bdc4743d432684b7~mv2.png"
+   }
+  ],
+  "defaultColor": "natural",
+  "images": [
+   {
+    "id": "8911d6_87d26cb483184fe2923ff3beb8c80793~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_41415996ea8746e2a03f2744ebd72c2a~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_5a9c550a1e49465e95f2492f02b8b42d~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_c8d6f277e6774f01ad79d8aa574da7d6~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_09aede17481b466b9deb5d43669e4c97~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_06e5f9927488473f86b31a0f8a5b043f~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_d0fa80467d754ae7bdc4743d432684b7~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_f92716d81f9940598eb5dabd05d778dc~mv2.jpg",
+    "w": 944,
+    "h": 944
+   },
+   {
+    "id": "8911d6_bd9ef5d6334d49f4a9e802deacd52512~mv2.jpg",
+    "w": 975,
+    "h": 975
+   },
+   {
+    "id": "8911d6_a4d378d3b8fc429aae2b4995006e9f32~mv2.jpg",
+    "w": 962,
+    "h": 962
+   },
+   {
+    "id": "8911d6_1334176a9d3d48f1a432c1d5f2b87fb4~mv2.jpg",
+    "w": 958,
+    "h": 958
+   },
+   {
+    "id": "8911d6_20e38bd0c9814a219b26e0d8384cca54~mv2.jpg",
+    "w": 942,
+    "h": 942
+   },
+   {
+    "id": "8911d6_11ea3fd6f7284dda94d3c78a9e5132ee~mv2.jpg",
+    "w": 940,
+    "h": 940
+   },
+   {
+    "id": "8911d6_cfa1fa9e0b524fb38073d7a8399787c1~mv2.jpg",
+    "w": 934,
+    "h": 934
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique y estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "campana",
+  "name": "Campana",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1030695,
+  "priceMax": 1030695,
+  "variants": [
+   {
+    "label": null,
+    "price": 1030695,
+    "size": "43 cm ancho × 30 cm alto",
+    "stock": {
+     "units": 2,
+     "color": "natural"
+    },
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_2b5e60418d5c44b190059988d870afd4~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_2b5e60418d5c44b190059988d870afd4~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, 1 pieza torneada en roble acabado mate y estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": true,
+  "aiNamed": false
+ },
+ {
+  "slug": "caperuza-redondeada",
+  "name": "Caperuza redondeada",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1232000,
+  "priceMax": 1232000,
+  "variants": [
+   {
+    "label": null,
+    "price": 1232000,
+    "size": "26,5 cm ancho × 47 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, 8 piezas de vidrio y cable textil color beige de 1 metro. Cable decorativo con 8 piezas de vidrio.",
+    "img": "8911d6_150193cdb8ce44a8a584c71342497489~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_150193cdb8ce44a8a584c71342497489~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique y estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, 8 piezas de vidrio y cable textil color beige de 1 metro. Cable decorativo con 8 piezas de vidrio.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "caperuza-yare",
+  "name": "Caperuza yaré",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1459893,
+  "priceMax": 1459893,
+  "variants": [
+   {
+    "label": null,
+    "price": 1459893,
+    "size": "42 cm ancho × 75 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_1b0f33c1bc0d4cfda6718bb9e2593231~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_1b0f33c1bc0d4cfda6718bb9e2593231~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural yaré, 1 metro de cable decorativo, compuesto por 13 piezas de madera en forma de gota. estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "cilindro",
+  "name": "Cilindro",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 581533,
+  "priceMax": 581533,
+  "variants": [
+   {
+    "label": null,
+    "price": 581533,
+    "size": "15 cm ancho × 37 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_cfce4e7cec784147913f55760062d1ed~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_6d0f85c0df19487b8f022eed42dc16d1~mv2.jpg"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_cfce4e7cec784147913f55760062d1ed~mv2.jpg"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_3478371d08404f1ca56a5cdcb90c6739~mv2.jpg"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_8a3dc70ee9cc4dc49086bfa743ecb20a~mv2.jpg"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_f7b660018d14433e8d7330b207aed0e8~mv2.jpg"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_3ecc7fb20bbf45bc8f27bc741b241801~mv2.jpg"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_ad2a2955d68241adba012331251477df~mv2.jpg"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_cfce4e7cec784147913f55760062d1ed~mv2.jpg",
+    "w": 1100,
+    "h": 1100
+   },
+   {
+    "id": "8911d6_20ccf43bfdfe4c4fabe3459111a27091~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_6d0f85c0df19487b8f022eed42dc16d1~mv2.jpg",
+    "w": 1083,
+    "h": 1083
+   },
+   {
+    "id": "8911d6_3478371d08404f1ca56a5cdcb90c6739~mv2.jpg",
+    "w": 1050,
+    "h": 1050
+   },
+   {
+    "id": "8911d6_8a3dc70ee9cc4dc49086bfa743ecb20a~mv2.jpg",
+    "w": 1026,
+    "h": 1026
+   },
+   {
+    "id": "8911d6_f7b660018d14433e8d7330b207aed0e8~mv2.jpg",
+    "w": 1011,
+    "h": 1011
+   },
+   {
+    "id": "8911d6_3ecc7fb20bbf45bc8f27bc741b241801~mv2.jpg",
+    "w": 971,
+    "h": 971
+   },
+   {
+    "id": "8911d6_ad2a2955d68241adba012331251477df~mv2.jpg",
+    "w": 962,
+    "h": 962
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique y 2 piezas torneadas en roble acabado mate.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "circasia",
+  "name": "Circasia",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1149067,
+  "priceMax": 1665652,
+  "variants": [
+   {
+    "label": "Pequeño",
+    "price": 1149067,
+    "size": "64 cm ancho × 78 cm alto",
+    "stock": {
+     "units": 4,
+     "color": "natural"
+    },
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_a3f27a24620740a0b6f6a08c2a9acf23~mv2.jpg"
+   },
+   {
+    "label": "Grande",
+    "price": 1665652,
+    "size": "80 cm ancho × 100 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_b014b2c79b1e4513841bd6cd890e24c0~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_154a2d6a6b424c5ea9c4e4efd978ddef~mv2.jpg"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_86ea4830774f4c469a9fd370a1c2c9f5~mv2.jpg"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_b014b2c79b1e4513841bd6cd890e24c0~mv2.jpg"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_41959733708245e682b982b62c5cf6b3~mv2.jpg"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_bf7eb58eb0364cc18476b697a9bfcd44~mv2.jpg"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_4a856abfa8c14e109dd209372fd63290~mv2.jpg"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_9d622bd8e58a46d288aeb69220da7677~mv2.jpg"
+   }
+  ],
+  "defaultColor": "natural",
+  "images": [
+   {
+    "id": "8911d6_b014b2c79b1e4513841bd6cd890e24c0~mv2.jpg",
+    "w": 921,
+    "h": 921
+   },
+   {
+    "id": "8911d6_154a2d6a6b424c5ea9c4e4efd978ddef~mv2.jpg",
+    "w": 931,
+    "h": 931
+   },
+   {
+    "id": "8911d6_86ea4830774f4c469a9fd370a1c2c9f5~mv2.jpg",
+    "w": 866,
+    "h": 866
+   },
+   {
+    "id": "8911d6_41959733708245e682b982b62c5cf6b3~mv2.jpg",
+    "w": 870,
+    "h": 870
+   },
+   {
+    "id": "8911d6_bf7eb58eb0364cc18476b697a9bfcd44~mv2.jpg",
+    "w": 902,
+    "h": 902
+   },
+   {
+    "id": "8911d6_4a856abfa8c14e109dd209372fd63290~mv2.jpg",
+    "w": 885,
+    "h": 885
+   },
+   {
+    "id": "8911d6_9d622bd8e58a46d288aeb69220da7677~mv2.jpg",
+    "w": 861,
+    "h": 861
+   },
+   {
+    "id": "8911d6_a3f27a24620740a0b6f6a08c2a9acf23~mv2.jpg",
+    "w": 1344,
+    "h": 1344
+   },
+   {
+    "id": "8911d6_d03d656fedf14ea59d3d802998f8f724~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_7cc5025905194e2088f2eacaee4311ea~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_3a1e61eaab9f4d58b4eb27c66e353f6d~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_5b24a56fbbaf4e2cbd91c1918ecfc2d5~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_27e3dce769ef4eef9ea1eff7a93dda16~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_c2114f66aaa94cadbb9885aa9a6b6d14~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique y estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": true,
+  "aiNamed": false
+ },
+ {
+  "slug": "circasia-cascada",
+  "name": "Circasia cascada",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1423210,
+  "priceMax": 1423210,
+  "variants": [
+   {
+    "label": null,
+    "price": 1423210,
+    "size": "64 cm ancho × 78 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_c0770b12ebf84e659a156ab1df958787~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_7292de495e364f82ab3347a489eba74e~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_c0770b12ebf84e659a156ab1df958787~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_66652eded2a94dd689c80baf874a782f~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_695d2df1359c4828a9f3090a5be6bee2~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_29be9c465bdf4a77ad4602c7d0eb2e58~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_22be1acdb5774dc28dd41944294ad379~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_e93abe3db06243a7a310f66652233b28~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_c0770b12ebf84e659a156ab1df958787~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_7292de495e364f82ab3347a489eba74e~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_695d2df1359c4828a9f3090a5be6bee2~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_22be1acdb5774dc28dd41944294ad379~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_66652eded2a94dd689c80baf874a782f~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_29be9c465bdf4a77ad4602c7d0eb2e58~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_e93abe3db06243a7a310f66652233b28~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra fique y estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "cocora",
+  "name": "Cocora",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 2188313,
+  "priceMax": 2188313,
+  "variants": [
+   {
+    "label": null,
+    "price": 2188313,
+    "size": "80 cm ancho × 63 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro, tubo de luz led color cálido.",
+    "img": "8911d6_a4e2bd38ce5b420a8a03d1db2d407bdf~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_a4e2bd38ce5b420a8a03d1db2d407bdf~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_aff63508ba9e451cadb65a7aaad2474e~mv2.png"
+   },
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_cab9e1b572ac462f90f88724c7869dd1~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_4d4d6aa445cd4b8bb1d90687316bf3a4~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_73b17302b6cd4d908c2e60d06f5d3b0e~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_f9bd47c37f7c4c0a82193371c1f2fbb8~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_9f8c60245f2849c0af4cebf6576a3a9e~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_a4e2bd38ce5b420a8a03d1db2d407bdf~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_aff63508ba9e451cadb65a7aaad2474e~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_cab9e1b572ac462f90f88724c7869dd1~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_4d4d6aa445cd4b8bb1d90687316bf3a4~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_73b17302b6cd4d908c2e60d06f5d3b0e~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_f9bd47c37f7c4c0a82193371c1f2fbb8~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_9f8c60245f2849c0af4cebf6576a3a9e~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro, tubo de luz led color cálido.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "cocora-doble",
+  "name": "Cocora doble",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 3703831,
+  "priceMax": 3703831,
+  "variants": [
+   {
+    "label": null,
+    "price": 3703831,
+    "size": "80 cm ancho × 126 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro. Contiene un tubo de luz led central color cálido.",
+    "img": "8911d6_1adf9fe560984a44b8fa4b187690e0ab~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_0cd731d56dba4ed7b9ee2914a0f23097~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_1adf9fe560984a44b8fa4b187690e0ab~mv2.jpg"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_cf405c240e2f4f62bc5796a4e0600415~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_6e9f7c82343f409ea83b3852bb7947f4~mv2.png"
+   },
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_db18eac377c24fd1affd950fb15b7d18~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_2ba1467c58e34446a64c33dbc958aace~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_9e03604bdb2d49c18deec3fed773cb75~mv2.png"
+   }
+  ],
+  "defaultColor": "natural",
+  "images": [
+   {
+    "id": "8911d6_1adf9fe560984a44b8fa4b187690e0ab~mv2.jpg",
+    "w": 1139,
+    "h": 1139
+   },
+   {
+    "id": "8911d6_cf405c240e2f4f62bc5796a4e0600415~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_db18eac377c24fd1affd950fb15b7d18~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_2ba1467c58e34446a64c33dbc958aace~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_0cd731d56dba4ed7b9ee2914a0f23097~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_9e03604bdb2d49c18deec3fed773cb75~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_6e9f7c82343f409ea83b3852bb7947f4~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, estructura en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro. Contiene un tubo de luz led central color cálido.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "cocora-doble-alargada",
+  "name": "Cocora doble alargada",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 3029078,
+  "priceMax": 3029078,
+  "variants": [
+   {
+    "label": null,
+    "price": 3029078,
+    "size": "60 cm ancho × 150 cm alto",
+    "stock": null,
+    "includes": "Contiene un tubo de luz led cálida central. Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_9298492d6d9f42e0998d2c9504661b25~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_9ab17607d4df4743ad6edf1a9f523838~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_428151d6185b446d90667840039ee87e~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_9298492d6d9f42e0998d2c9504661b25~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_d5a3077b87fc4641a07d85f3c1a1c063~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_1b35f427158948faaa4f5f1a88208907~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_0d89df4dc93b4a7a90837c061b4d2b9e~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_c7f9d82f1f4747ceaabe59f208fcf87a~mv2.png"
+   }
+  ],
+  "defaultColor": "natural",
+  "images": [
+   {
+    "id": "8911d6_9298492d6d9f42e0998d2c9504661b25~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_9ab17607d4df4743ad6edf1a9f523838~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_428151d6185b446d90667840039ee87e~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_d5a3077b87fc4641a07d85f3c1a1c063~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_1b35f427158948faaa4f5f1a88208907~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_c7f9d82f1f4747ceaabe59f208fcf87a~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_0d89df4dc93b4a7a90837c061b4d2b9e~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique y estructura liviana en alambre con pintura electrostática.",
+  "includes": "Contiene un tubo de luz led cálida central. Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "cupula-hexagonal",
+  "name": "Cúpula hexagonal",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1007691,
+  "priceMax": 1007691,
+  "variants": [
+   {
+    "label": null,
+    "price": 1007691,
+    "size": "40 cm diámetro × 60 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro. Cordón de 5 piezas de madera roble.",
+    "img": "8911d6_023685527c3344e0a52da24630989f52~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_e1393ac4cafb47629f3e61ab5aec700d~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_023685527c3344e0a52da24630989f52~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_e1b20e7f4c414d23917ee8c3a533acff~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_475f1752fad14a8f9bd169b489927ee5~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_625335b62beb47d68473d0e6249e40a1~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_05569b81ecf040ffaf178e78ed0261ac~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_3f1327005fec4cdcab02b07d40588b81~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_023685527c3344e0a52da24630989f52~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_e1393ac4cafb47629f3e61ab5aec700d~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_e1b20e7f4c414d23917ee8c3a533acff~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_475f1752fad14a8f9bd169b489927ee5~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_625335b62beb47d68473d0e6249e40a1~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_05569b81ecf040ffaf178e78ed0261ac~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_3f1327005fec4cdcab02b07d40588b81~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique. 5 piezas torneadas en roble mate.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro. Cordón de 5 piezas de madera roble.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "cuyabra",
+  "name": "Cuyabra",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1006877,
+  "priceMax": 1725220,
+  "variants": [
+   {
+    "label": "Pequeño",
+    "price": 1006877,
+    "size": "50 cm ancho × 61 cm alto",
+    "stock": {
+     "units": 3,
+     "color": null
+    },
+    "includes": "Portalámparas y cable textil color beige de 1 metro.",
+    "img": "8911d6_8a5a21a5ba7c4dd2944a048753650ffa~mv2.png"
+   },
+   {
+    "label": null,
+    "price": 1725220,
+    "size": "65 cm ancho × 85 cm alto",
+    "stock": {
+     "units": 1,
+     "color": "moreno"
+    },
+    "includes": "Portalámparas, 7 piezas de madera y cable textil color beige de 1 metro.",
+    "img": "8911d6_08e2f364e04d42d6b05c2f86a72953a8~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_e86e109750214cfb9a6d2b84bc18d6d7~mv2.jpg"
+   },
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_d862e0229f994ec397f98ace83b7cb4c~mv2.jpg"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_6c75ae98b4f04ae183391b9854dc3217~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_0503cfa94a2f46bbaa49323c09986386~mv2.jpg"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_c6cbf6fc9d2f4a09b4fd5b8d10dd21e1~mv2.jpg"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_292c8197661c4369ba384cd6e03bd575~mv2.jpg"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_4c0c5f93d3794cdc8164fb648b7c9573~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_6c75ae98b4f04ae183391b9854dc3217~mv2.png",
+    "w": 1080,
+    "h": 1080
+   },
+   {
+    "id": "8911d6_e86e109750214cfb9a6d2b84bc18d6d7~mv2.jpg",
+    "w": 1196,
+    "h": 1196
+   },
+   {
+    "id": "8911d6_d862e0229f994ec397f98ace83b7cb4c~mv2.jpg",
+    "w": 1188,
+    "h": 1188
+   },
+   {
+    "id": "8911d6_0503cfa94a2f46bbaa49323c09986386~mv2.jpg",
+    "w": 1186,
+    "h": 1186
+   },
+   {
+    "id": "8911d6_c6cbf6fc9d2f4a09b4fd5b8d10dd21e1~mv2.jpg",
+    "w": 1183,
+    "h": 1183
+   },
+   {
+    "id": "8911d6_292c8197661c4369ba384cd6e03bd575~mv2.jpg",
+    "w": 1190,
+    "h": 1190
+   },
+   {
+    "id": "8911d6_4c0c5f93d3794cdc8164fb648b7c9573~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_08e2f364e04d42d6b05c2f86a72953a8~mv2.jpg",
+    "w": 1105,
+    "h": 1105
+   },
+   {
+    "id": "8911d6_8a5a21a5ba7c4dd2944a048753650ffa~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique y estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, 6 piezas de madera y cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": true,
+  "aiNamed": false
+ },
+ {
+  "slug": "filandia",
+  "name": "Filandia",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1164916,
+  "priceMax": 1428064,
+  "variants": [
+   {
+    "label": "Pequeño",
+    "price": 1164916,
+    "size": "60 cm ancho × 73 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_b3a5c774c44c4373ad12c5d1a07b7dcb~mv2.png"
+   },
+   {
+    "label": "Grande",
+    "price": 1428064,
+    "size": "85 cm ancho × 105 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_b55dfa14ff9d495c8bba036e57f8f05b~mv2.jpg"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_b55dfa14ff9d495c8bba036e57f8f05b~mv2.jpg",
+    "w": 1110,
+    "h": 1110
+   },
+   {
+    "id": "8911d6_b3a5c774c44c4373ad12c5d1a07b7dcb~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Guadua biche y estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "flor",
+  "name": "Flor",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1529910,
+  "priceMax": 1529910,
+  "variants": [
+   {
+    "label": null,
+    "price": 1529910,
+    "size": "85 cm ancho × 42 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_fdd0fb7fdaa14db585411a49213d2c08~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_fafa7ba171944165ae053eaa30506b00~mv2.jpg"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_fdd0fb7fdaa14db585411a49213d2c08~mv2.jpg"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_3c4088cc5051405e8a1c1d8d4835cc2b~mv2.jpg"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_a2ea89d145ae4203a3dd7816686099ba~mv2.jpg"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_f6699e851c3c48eaac1042f62a1d4a48~mv2.jpg"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_0fffe58afb7846189610d6dc45d56b75~mv2.jpg"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_cdf52fa1c7594d218c896fd8230e018c~mv2.jpg"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_fdd0fb7fdaa14db585411a49213d2c08~mv2.jpg",
+    "w": 923,
+    "h": 923
+   },
+   {
+    "id": "8911d6_0fffe58afb7846189610d6dc45d56b75~mv2.jpg",
+    "w": 943,
+    "h": 943
+   },
+   {
+    "id": "8911d6_f6699e851c3c48eaac1042f62a1d4a48~mv2.jpg",
+    "w": 885,
+    "h": 885
+   },
+   {
+    "id": "8911d6_3c4088cc5051405e8a1c1d8d4835cc2b~mv2.jpg",
+    "w": 926,
+    "h": 926
+   },
+   {
+    "id": "8911d6_a2ea89d145ae4203a3dd7816686099ba~mv2.jpg",
+    "w": 904,
+    "h": 904
+   },
+   {
+    "id": "8911d6_fafa7ba171944165ae053eaa30506b00~mv2.jpg",
+    "w": 862,
+    "h": 862
+   },
+   {
+    "id": "8911d6_cdf52fa1c7594d218c896fd8230e018c~mv2.jpg",
+    "w": 869,
+    "h": 869
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, 6 piezas en roble acabado mate.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "guatin",
+  "name": "Guatín",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 518927,
+  "priceMax": 635859,
+  "variants": [
+   {
+    "label": "Pequeño",
+    "price": 518927,
+    "size": "30 cm ancho × 28 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_5ea24f903e1f4055a52c9bff8061ac29~mv2.png"
+   },
+   {
+    "label": "Mediano",
+    "price": 577938,
+    "size": "35 cm ancho × 32 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_52ebf2205668405fa6b0059b3e8c87b4~mv2.jpg"
+   },
+   {
+    "label": "Grande",
+    "price": 635859,
+    "size": "40 cm ancho × 36 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_39731a9c400445fe800c912075e2cebe~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_4dfe2d110efa4fba8c451e5b52f78d48~mv2.jpg"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_899a31116b79471d8214f79529bf35ac~mv2.jpg"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_52ebf2205668405fa6b0059b3e8c87b4~mv2.jpg"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_6b3dc898a60640c1aeda0838b9f79a75~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_132b8d7924ac4a12aca155d0ef8d7696~mv2.jpg"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_67cfb8b07c2847bfbf6d471b9cea0e60~mv2.jpg"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_aec002d382e34f72b0f84dc5164785a4~mv2.jpg"
+   }
+  ],
+  "defaultColor": "natural",
+  "images": [
+   {
+    "id": "8911d6_52ebf2205668405fa6b0059b3e8c87b4~mv2.jpg",
+    "w": 718,
+    "h": 718
+   },
+   {
+    "id": "8911d6_4dfe2d110efa4fba8c451e5b52f78d48~mv2.jpg",
+    "w": 671,
+    "h": 671
+   },
+   {
+    "id": "8911d6_899a31116b79471d8214f79529bf35ac~mv2.jpg",
+    "w": 695,
+    "h": 695
+   },
+   {
+    "id": "8911d6_6b3dc898a60640c1aeda0838b9f79a75~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_132b8d7924ac4a12aca155d0ef8d7696~mv2.jpg",
+    "w": 709,
+    "h": 709
+   },
+   {
+    "id": "8911d6_67cfb8b07c2847bfbf6d471b9cea0e60~mv2.jpg",
+    "w": 685,
+    "h": 685
+   },
+   {
+    "id": "8911d6_aec002d382e34f72b0f84dc5164785a4~mv2.jpg",
+    "w": 711,
+    "h": 711
+   },
+   {
+    "id": "8911d6_5ea24f903e1f4055a52c9bff8061ac29~mv2.png",
+    "w": 1080,
+    "h": 1080
+   },
+   {
+    "id": "8911d6_dd241e9db9ff4eabad19c58b04e7abf1~mv2.png",
+    "w": 1080,
+    "h": 1080
+   },
+   {
+    "id": "8911d6_f0a8dd1fc30b43d9b9032fc1c91370c4~mv2.png",
+    "w": 1080,
+    "h": 1080
+   },
+   {
+    "id": "8911d6_ffd173382e594bd68b3c40abd1e7fd57~mv2.png",
+    "w": 1080,
+    "h": 1080
+   },
+   {
+    "id": "8911d6_c82d94cd3a0644a8aecf026c6b550fca~mv2.png",
+    "w": 1080,
+    "h": 1080
+   },
+   {
+    "id": "8911d6_e4ba0560e12d4129aa357e133e04109a~mv2.png",
+    "w": 1080,
+    "h": 1080
+   },
+   {
+    "id": "8911d6_babf7a32f3ab4f6a98e61f12e443347c~mv2.png",
+    "w": 1080,
+    "h": 1080
+   },
+   {
+    "id": "8911d6_39731a9c400445fe800c912075e2cebe~mv2.jpg",
+    "w": 993,
+    "h": 993
+   },
+   {
+    "id": "8911d6_356fd773f1b447cf9b7cec3043b1a5df~mv2.jpg",
+    "w": 527,
+    "h": 527
+   },
+   {
+    "id": "8911d6_54b362c3a68f4eb69382e3443be206c5~mv2.jpg",
+    "w": 509,
+    "h": 509
+   },
+   {
+    "id": "8911d6_5f079f735cb74f5f8bee308d8982e824~mv2.jpg",
+    "w": 530,
+    "h": 530
+   },
+   {
+    "id": "8911d6_0a90a45b91914fa1826530d15872db27~mv2.jpg",
+    "w": 474,
+    "h": 474
+   },
+   {
+    "id": "8911d6_7e5ace55ace0414b9473728c1838fdfc~mv2.jpg",
+    "w": 483,
+    "h": 483
+   },
+   {
+    "id": "8911d6_4bea3771d5bc48cd8c2d162ba5097090~mv2.jpg",
+    "w": 488,
+    "h": 488
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique y estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "mitaca",
+  "name": "Mitaca",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1095854,
+  "priceMax": 1095854,
+  "variants": [
+   {
+    "label": null,
+    "price": 1095854,
+    "size": "27 cm ancho × 68 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_0af94511e4f543e4925b4a9670841cbe~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_37ecf563f8d640a8aa10abac668ec1a5~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_0af94511e4f543e4925b4a9670841cbe~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_be5fc673564b45fbbb57cf40c5e86471~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_e3125a13cf7f4dafae715f403436b926~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_150002f00cbb4f05ad446d7bb5b3b576~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_b44187d7c44d4bb5b9db2fc4a14e1503~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_9155ef0ba6db4d26a4fc5cd4221046a4~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_0af94511e4f543e4925b4a9670841cbe~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_37ecf563f8d640a8aa10abac668ec1a5~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_be5fc673564b45fbbb57cf40c5e86471~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_e3125a13cf7f4dafae715f403436b926~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_150002f00cbb4f05ad446d7bb5b3b576~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_b44187d7c44d4bb5b9db2fc4a14e1503~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_9155ef0ba6db4d26a4fc5cd4221046a4~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, 1 pieza torneada en roble acabado mate y estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "pergamino",
+  "name": "Pergamino",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1026313,
+  "priceMax": 1026313,
+  "variants": [
+   {
+    "label": null,
+    "price": 1026313,
+    "size": "46 cm ancho × 40 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_1bb112abcd72497a9ba9afb112a3ef51~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_4569494df121473bb0dcb91f2875bc5d~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_1bb112abcd72497a9ba9afb112a3ef51~mv2.jpg"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_a4c79d94460547ef8068ac7b7183976e~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_47b6e610d7384584b97e9bb2f6a9fce7~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_26906f38858d436f814e80b7612d5328~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_b37c515ea9f24374afa82ea54f66e0e6~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_83ee90f9bbeb4567b2fc3df59ea5e3a1~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_1bb112abcd72497a9ba9afb112a3ef51~mv2.jpg",
+    "w": 1156,
+    "h": 1156
+   },
+   {
+    "id": "8911d6_4569494df121473bb0dcb91f2875bc5d~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_a4c79d94460547ef8068ac7b7183976e~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_47b6e610d7384584b97e9bb2f6a9fce7~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_26906f38858d436f814e80b7612d5328~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_b37c515ea9f24374afa82ea54f66e0e6~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_83ee90f9bbeb4567b2fc3df59ea5e3a1~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, 1 pieza torneada en roble acabado mate y estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "pilares",
+  "name": "Pilares",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 868732,
+  "priceMax": 868732,
+  "variants": [
+   {
+    "label": null,
+    "price": 868732,
+    "size": "32 cm ancho × 33 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro y 4 piezas en madera acabado mate.",
+    "img": "8911d6_32b756c14b404724ac9ffac2b5cfe4b1~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_8e3109cefdea4ba6aba9b07247129cbf~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_b9091ecca6944ad3a4e64be71e756b69~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_32b756c14b404724ac9ffac2b5cfe4b1~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_46e5a2386dc2419981e61b6796a12f12~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_0b8c748daf4c4500b2376c838e75414d~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_3586f994608a49b1afccaa09151894a6~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_7ccca2230a9e432f9f289e3c1f2863f8~mv2.png"
+   }
+  ],
+  "defaultColor": "natural",
+  "images": [
+   {
+    "id": "8911d6_32b756c14b404724ac9ffac2b5cfe4b1~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_8e3109cefdea4ba6aba9b07247129cbf~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_b9091ecca6944ad3a4e64be71e756b69~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_46e5a2386dc2419981e61b6796a12f12~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_0b8c748daf4c4500b2376c838e75414d~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_3586f994608a49b1afccaa09151894a6~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_7ccca2230a9e432f9f289e3c1f2863f8~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Tejido en hilo de fique. estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro y 4 piezas en madera acabado mate.",
+  "customizable": true,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "poporo",
+  "name": "Poporo",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 902680,
+  "priceMax": 1506305,
+  "variants": [
+   {
+    "label": "Pequeño",
+    "price": 902680,
+    "size": "42 cm ancho × 52 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro",
+    "img": "8911d6_f3c3d0ea0fc64372abe04becd6d6d186~mv2.png"
+   },
+   {
+    "label": "Grande",
+    "price": 1506305,
+    "size": "85 cm ancho × 107 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_a5258b052ec046d8a5a00f8b16839602~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_e8fdb009cfa241a18a16dad45964e013~mv2.jpg"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_7fb88bbac231404fa78d9db3a3967587~mv2.jpg"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_a5258b052ec046d8a5a00f8b16839602~mv2.jpg"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_f39e9de35c78463b96b3659bb1fd7625~mv2.jpg"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_a79d0b72ea844b14abee41736be4fcda~mv2.jpg"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_9610bae8a1914780a1317997cff6cba4~mv2.jpg"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_fb90fc5b7ab3443eb4f56bfc1f3c6949~mv2.jpg"
+   }
+  ],
+  "defaultColor": "natural",
+  "images": [
+   {
+    "id": "8911d6_a5258b052ec046d8a5a00f8b16839602~mv2.jpg",
+    "w": 748,
+    "h": 748
+   },
+   {
+    "id": "8911d6_e8fdb009cfa241a18a16dad45964e013~mv2.jpg",
+    "w": 829,
+    "h": 829
+   },
+   {
+    "id": "8911d6_7fb88bbac231404fa78d9db3a3967587~mv2.jpg",
+    "w": 678,
+    "h": 678
+   },
+   {
+    "id": "8911d6_f39e9de35c78463b96b3659bb1fd7625~mv2.jpg",
+    "w": 705,
+    "h": 705
+   },
+   {
+    "id": "8911d6_a79d0b72ea844b14abee41736be4fcda~mv2.jpg",
+    "w": 658,
+    "h": 658
+   },
+   {
+    "id": "8911d6_9610bae8a1914780a1317997cff6cba4~mv2.jpg",
+    "w": 718,
+    "h": 718
+   },
+   {
+    "id": "8911d6_fb90fc5b7ab3443eb4f56bfc1f3c6949~mv2.jpg",
+    "w": 652,
+    "h": 652
+   },
+   {
+    "id": "8911d6_f3c3d0ea0fc64372abe04becd6d6d186~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_5097039496004505b5bd4ac3e27d21a2~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_4bfad08cbfd3421988551a98a263c425~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_5c2add17d8d742b7b7f5fdbb2314d2be~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_322497e4acf24d0483e1b34d2f73b24e~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_28388a6d3120477494877868305262bf~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_86a706efca024052b4f4dd5a8961ebad~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique y estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "quimbaya",
+  "name": "Quimbaya",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1702785,
+  "priceMax": 2905092,
+  "variants": [
+   {
+    "label": "Pequeño",
+    "price": 1702785,
+    "size": "80 cm ancho × 50 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_f00ff95df82e434fad8fea09eb06b318~mv2.png"
+   },
+   {
+    "label": "Grande",
+    "price": 2905092,
+    "size": "100 cm ancho × 62 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_73883e137a554aff90756e4dbbcc76f8~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_db2788ff4d3b49efbbe73e247f4f8421~mv2.jpg"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_73883e137a554aff90756e4dbbcc76f8~mv2.jpg"
+   },
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_8710472fd58a438899cb7310c526f1f3~mv2.jpg"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_f5f622d029ac4efc8b89a36d4830a6d1~mv2.jpg"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_d9801f16b17f4a508a56d09d571252a7~mv2.jpg"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_c9e7bc3d77394288b311216113a24298~mv2.jpg"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_1c8958086df74b7798b3a56815d32344~mv2.jpg"
+   }
+  ],
+  "defaultColor": "natural",
+  "images": [
+   {
+    "id": "8911d6_73883e137a554aff90756e4dbbcc76f8~mv2.jpg",
+    "w": 987,
+    "h": 987
+   },
+   {
+    "id": "8911d6_8710472fd58a438899cb7310c526f1f3~mv2.jpg",
+    "w": 952,
+    "h": 952
+   },
+   {
+    "id": "8911d6_db2788ff4d3b49efbbe73e247f4f8421~mv2.jpg",
+    "w": 913,
+    "h": 913
+   },
+   {
+    "id": "8911d6_f5f622d029ac4efc8b89a36d4830a6d1~mv2.jpg",
+    "w": 887,
+    "h": 887
+   },
+   {
+    "id": "8911d6_d9801f16b17f4a508a56d09d571252a7~mv2.jpg",
+    "w": 905,
+    "h": 905
+   },
+   {
+    "id": "8911d6_c9e7bc3d77394288b311216113a24298~mv2.jpg",
+    "w": 821,
+    "h": 821
+   },
+   {
+    "id": "8911d6_1c8958086df74b7798b3a56815d32344~mv2.jpg",
+    "w": 863,
+    "h": 863
+   },
+   {
+    "id": "8911d6_f00ff95df82e434fad8fea09eb06b318~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_a974a757c233451c995914b065d4e499~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_e44f9a242575486cb99fd9f72acc2cc2~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_45b21cdc02574dd9b6f1f0688e91fe10~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_3cd3a0e1066941a593771837dc4507c3~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_2590e1bb5deb46cbb35ecece00de0ea9~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_033a5a4287f144fea44575aa6048a1aa~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": true
+ },
+ {
+  "slug": "racimo",
+  "name": "Racimo",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 2520691,
+  "priceMax": 2520691,
+  "variants": [
+   {
+    "label": null,
+    "price": 2520691,
+    "size": "50 cm ancho × 100 cm alto",
+    "stock": {
+     "units": 1,
+     "color": "moreno"
+    },
+    "includes": "Portalámparas para cada cartucho, y cable textil color beige de 1 metro.",
+    "img": "8911d6_8042c4027b834efd986854b601cb6149~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_f352d4053b8f436d82b0da87ffcb611a~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_8042c4027b834efd986854b601cb6149~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_6b65bae2281f47279d08f7ca2e40438e~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_dc516af051aa4775b3be6905a3f00ee4~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_1270d37c988547519a05c60308227b38~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_77e5214eb8344115924c5f5f22d30ada~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_55bdb39dc5ad40d6aff274f84455d07f~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_8042c4027b834efd986854b601cb6149~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_f352d4053b8f436d82b0da87ffcb611a~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_6b65bae2281f47279d08f7ca2e40438e~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_dc516af051aa4775b3be6905a3f00ee4~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_1270d37c988547519a05c60308227b38~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_77e5214eb8344115924c5f5f22d30ada~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_55bdb39dc5ad40d6aff274f84455d07f~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "6 cartuchos en fique y estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas para cada cartucho, y cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": true,
+  "aiNamed": false
+ },
+ {
+  "slug": "salento-cuero",
+  "name": "Salento cuero",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 937212,
+  "priceMax": 1155812,
+  "variants": [
+   {
+    "label": "Pequeño",
+    "price": 937212,
+    "size": "32 cm ancho × 50 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_3c6f5876616440febc75d6a75c651a19~mv2.png"
+   },
+   {
+    "label": "Grande",
+    "price": 1155812,
+    "size": "34 cm ancho × 60 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_fe00cc96fe3249338015ac014bb844d0~mv2.jpg"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_fe00cc96fe3249338015ac014bb844d0~mv2.jpg",
+    "w": 975,
+    "h": 975
+   },
+   {
+    "id": "8911d6_3c6f5876616440febc75d6a75c651a19~mv2.png",
+    "w": 1080,
+    "h": 1080
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural mimbre y cuero. Estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "salento-tejida",
+  "name": "Salento tejida",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1091608,
+  "priceMax": 1091608,
+  "variants": [
+   {
+    "label": null,
+    "price": 1091608,
+    "size": "34 cm ancho × 60 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_3a84dc3004e64592bedbec9e6399a0be~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_0503417168034f6b9f876bc4298573e4~mv2.jpg"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_33e077ca23424db4a249c4a4fe40933d~mv2.jpg"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_3a84dc3004e64592bedbec9e6399a0be~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_4df750ec553040f295066325e4f1b0d5~mv2.jpg"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_ed8c41514ea64f6ea8b876a5e30943cf~mv2.jpg"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_518b53c635544bab895432bf9f4cbba4~mv2.jpg"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_519bf60993c54efdaf2c709f52859089~mv2.jpg"
+   }
+  ],
+  "defaultColor": "natural",
+  "images": [
+   {
+    "id": "8911d6_3a84dc3004e64592bedbec9e6399a0be~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_0503417168034f6b9f876bc4298573e4~mv2.jpg",
+    "w": 1145,
+    "h": 1145
+   },
+   {
+    "id": "8911d6_33e077ca23424db4a249c4a4fe40933d~mv2.jpg",
+    "w": 1179,
+    "h": 1179
+   },
+   {
+    "id": "8911d6_4df750ec553040f295066325e4f1b0d5~mv2.jpg",
+    "w": 1151,
+    "h": 1151
+   },
+   {
+    "id": "8911d6_ed8c41514ea64f6ea8b876a5e30943cf~mv2.jpg",
+    "w": 1168,
+    "h": 1168
+   },
+   {
+    "id": "8911d6_518b53c635544bab895432bf9f4cbba4~mv2.jpg",
+    "w": 1161,
+    "h": 1161
+   },
+   {
+    "id": "8911d6_519bf60993c54efdaf2c709f52859089~mv2.jpg",
+    "w": 1150,
+    "h": 1150
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique y 2 piezas torneadas en roble acabado mate.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "tatacoa",
+  "name": "Tatacoa",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 2069142,
+  "priceMax": 2069142,
+  "variants": [
+   {
+    "label": null,
+    "price": 2069142,
+    "size": "35 cm ancho × 140 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro. Contiene un tubo de luz led central color cálido.",
+    "img": "8911d6_8a7abc3941ae4abf95ee941cd039fc72~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_8a7abc3941ae4abf95ee941cd039fc72~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_a22465557737499b8c3f6fa72dc86c95~mv2.png"
+   },
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_db88e104fbca49e6912f231924d679b2~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_2071e9e5d2494aa08199695a65427694~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_27c0f6a990684b98a9fa46a5d8bf8940~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_4e2f4c27c75f45ef9ffb3dccc8008309~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_41d341c1f967461bbd8904283aa6e492~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_8a7abc3941ae4abf95ee941cd039fc72~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_db88e104fbca49e6912f231924d679b2~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_a22465557737499b8c3f6fa72dc86c95~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_2071e9e5d2494aa08199695a65427694~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_27c0f6a990684b98a9fa46a5d8bf8940~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_4e2f4c27c75f45ef9ffb3dccc8008309~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_41d341c1f967461bbd8904283aa6e492~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, estructura liviana en alambre con pintura electrostática y 2 correas de cuero. La lámpara se puede realizar en formato vertical y horizontal.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro. Contiene un tubo de luz led central color cálido.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "tebaida",
+  "name": "Tebaida",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1598486,
+  "priceMax": 1598486,
+  "variants": [
+   {
+    "label": null,
+    "price": 1598486,
+    "size": "26 cm ancho × 61 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable textil color beige de 1 metro.",
+    "img": "8911d6_096558d7b6064e0ca5709eb60fa54ef7~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_50f2c2426e504a029a74cccdf487b311~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_58ffc2b5461a4b879db2cd1270288cd1~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_096558d7b6064e0ca5709eb60fa54ef7~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_018946427cc6436181d07a0fd7811166~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_9aed24d7e0344cf0a2a84d75544baac0~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_873cb5c24c5548b09faaa962ce569bc8~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_db1724bb30d941aebf4715e1365ec239~mv2.png"
+   }
+  ],
+  "defaultColor": "natural",
+  "images": [
+   {
+    "id": "8911d6_096558d7b6064e0ca5709eb60fa54ef7~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_58ffc2b5461a4b879db2cd1270288cd1~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_db1724bb30d941aebf4715e1365ec239~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_018946427cc6436181d07a0fd7811166~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_9aed24d7e0344cf0a2a84d75544baac0~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_873cb5c24c5548b09faaa962ce569bc8~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_50f2c2426e504a029a74cccdf487b311~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "yarumo",
+  "name": "Yarumo",
+  "type": "colgante",
+  "typeLabel": "Lámpara colgante",
+  "price": 1306854,
+  "priceMax": 1306854,
+  "variants": [
+   {
+    "label": null,
+    "price": 1306854,
+    "size": "76 cm ancho × 58 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, 7 piezas de madera y cable textil color beige de 1 metro.",
+    "img": "8911d6_4eccf08030fd48378339d9c971b9e0d5~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_ebfc55de24314531bc894bf2be3ef9c0~mv2.jpg"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_4eccf08030fd48378339d9c971b9e0d5~mv2.jpg"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_49c4c04e50d241f6a9e24a3f97e64bef~mv2.jpg"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_a2592768982b49178bfb0b60517a6a91~mv2.jpg"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_2de54a4e326041068cac35ea5042b902~mv2.jpg"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_efe736f54a84472ba0d6696eee539d3d~mv2.jpg"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_05cc8749ee55469391e594e7c6cb3c47~mv2.jpg"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_4eccf08030fd48378339d9c971b9e0d5~mv2.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "id": "8911d6_ebfc55de24314531bc894bf2be3ef9c0~mv2.jpg",
+    "w": 1018,
+    "h": 1018
+   },
+   {
+    "id": "8911d6_49c4c04e50d241f6a9e24a3f97e64bef~mv2.jpg",
+    "w": 996,
+    "h": 996
+   },
+   {
+    "id": "8911d6_a2592768982b49178bfb0b60517a6a91~mv2.jpg",
+    "w": 1002,
+    "h": 1002
+   },
+   {
+    "id": "8911d6_2de54a4e326041068cac35ea5042b902~mv2.jpg",
+    "w": 999,
+    "h": 999
+   },
+   {
+    "id": "8911d6_efe736f54a84472ba0d6696eee539d3d~mv2.jpg",
+    "w": 1021,
+    "h": 1021
+   },
+   {
+    "id": "8911d6_05cc8749ee55469391e594e7c6cb3c47~mv2.jpg",
+    "w": 1008,
+    "h": 1008
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique y 1 pieza torneada en roble acabado mate.",
+  "includes": "Portalámparas, 7 piezas de madera y cable textil color beige de 1 metro.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "bahareque",
+  "name": "Bahareque",
+  "type": "piso",
+  "typeLabel": "Lámpara de piso",
+  "price": 1595720,
+  "priceMax": 1595720,
+  "variants": [
+   {
+    "label": null,
+    "price": 1595720,
+    "size": "35 cm ancho × 180 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+    "img": "8911d6_9cbaeef44feb448f8a9b47a016784bb4~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_7643d7f4cfb4417b9302c495202ad244~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_9cbaeef44feb448f8a9b47a016784bb4~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_00b15ccb32104ba9951fa75b21795670~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_1fa61df539b64c4098d66aa3f1654115~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_94260424a0c442199bc1940334c3bea7~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_c8794054a48542d1be9cc507817d96d9~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_13a6dac2d2e042bb8d2a185624e86825~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_9cbaeef44feb448f8a9b47a016784bb4~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_7643d7f4cfb4417b9302c495202ad244~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_1fa61df539b64c4098d66aa3f1654115~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_c8794054a48542d1be9cc507817d96d9~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_94260424a0c442199bc1940334c3bea7~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_13a6dac2d2e042bb8d2a185624e86825~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_00b15ccb32104ba9951fa75b21795670~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural yute, 2 piezas en roble acabado mate. Estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": true
+ },
+ {
+  "slug": "base-de-esferas",
+  "name": "Base de esferas",
+  "type": "piso",
+  "typeLabel": "Lámpara de piso",
+  "price": 1222955,
+  "priceMax": 1222955,
+  "variants": [
+   {
+    "label": null,
+    "price": 1222955,
+    "size": "48 cm ancho × 138 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+    "img": "8911d6_f004d2b83cd94354b22f126fc5fb5f52~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_cd6472ae93ed4c8c86a0953d7da7cb57~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_5ac6fced4a234fdba20742e0f16f2810~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_f004d2b83cd94354b22f126fc5fb5f52~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_14162971c63247418549c664345cd6bb~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_dfd84d18cbca4c78b9707a0fb7294205~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_5aa16d9ec25d469eb064664e5b621b23~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_06ef076c89194e84a1eec47ae58e41c0~mv2.png"
+   }
+  ],
+  "defaultColor": "natural",
+  "images": [
+   {
+    "id": "8911d6_f004d2b83cd94354b22f126fc5fb5f52~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_cd6472ae93ed4c8c86a0953d7da7cb57~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_5ac6fced4a234fdba20742e0f16f2810~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_06ef076c89194e84a1eec47ae58e41c0~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_14162971c63247418549c664345cd6bb~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_5aa16d9ec25d469eb064664e5b621b23~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_dfd84d18cbca4c78b9707a0fb7294205~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra de fique, 18 piezas roble acabado mate. Estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "base-de-madera",
+  "name": "Base de madera",
+  "type": "piso",
+  "typeLabel": "Lámpara de piso",
+  "price": 2161851,
+  "priceMax": 2161851,
+  "variants": [
+   {
+    "label": null,
+    "price": 2161851,
+    "size": "28 cm ancho × 165 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado con clavija e interruptor",
+    "img": "8911d6_90de6291f43242748a4e1be47688b330~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_bb9e17cdb0e149eb8865d97bec4a64a0~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_90de6291f43242748a4e1be47688b330~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_f8b3766bc68c4e8fa3a1ba48739564b2~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_03fb49c09c7b4b2fa195e4d68db2fb1d~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_c8773aa54fb6410b89165800f03c0f51~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_46588d44da9043f88fc69ed169e78fbc~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_bc895323e06745dab883c3ddadfd8dc6~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_90de6291f43242748a4e1be47688b330~mv2.png",
+    "w": 900,
+    "h": 900
+   },
+   {
+    "id": "8911d6_f8b3766bc68c4e8fa3a1ba48739564b2~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_bb9e17cdb0e149eb8865d97bec4a64a0~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_03fb49c09c7b4b2fa195e4d68db2fb1d~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_c8773aa54fb6410b89165800f03c0f51~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_46588d44da9043f88fc69ed169e78fbc~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_bc895323e06745dab883c3ddadfd8dc6~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, madera y estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable encauchetado con clavija e interruptor",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "caperuza-crochet",
+  "name": "Caperuza crochet",
+  "type": "piso",
+  "typeLabel": "Lámpara de piso",
+  "price": 1918976,
+  "priceMax": 1918976,
+  "variants": [
+   {
+    "label": null,
+    "price": 1918976,
+    "size": "53 cm ancho × 160 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+    "img": "8911d6_fb4dfb0b65c248e297bac2f06d8f7cd0~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_28db008169ee490dad86bb03abfb110a~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_fb4dfb0b65c248e297bac2f06d8f7cd0~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_12c3e4424a4443ee999fdf9d31f6c6a9~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_bb3def1ff3fa4ec7a1d0cffa42a08ede~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_9a2bae01ce1a4a7d939649852bbd85fe~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_147ddec100f04ed79b9b5b0888c3d41d~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_a0e8175299c64aa0b209382dda4b5df5~mv2.png"
+   }
+  ],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_fb4dfb0b65c248e297bac2f06d8f7cd0~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_147ddec100f04ed79b9b5b0888c3d41d~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_12c3e4424a4443ee999fdf9d31f6c6a9~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_28db008169ee490dad86bb03abfb110a~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_bb3def1ff3fa4ec7a1d0cffa42a08ede~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_9a2bae01ce1a4a7d939649852bbd85fe~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_a0e8175299c64aa0b209382dda4b5df5~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "donas-de-yare",
+  "name": "Donas de yare",
+  "type": "piso",
+  "typeLabel": "Lámpara de piso",
+  "price": 3431130,
+  "priceMax": 3431130,
+  "variants": [
+   {
+    "label": null,
+    "price": 3431130,
+    "size": "60 cm ancho × 150 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+    "img": "8911d6_72400b94ad6e4ae5a99aa0b3ead6900e~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_72400b94ad6e4ae5a99aa0b3ead6900e~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural yare. Estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "modulos-de-vidrio-de-piso",
+  "name": "Módulos de vidrio de piso",
+  "type": "piso",
+  "typeLabel": "Lámpara de piso",
+  "price": 4821281,
+  "priceMax": 4821281,
+  "variants": [
+   {
+    "label": null,
+    "price": 4821281,
+    "size": "49 cm ancho × 145 cm alto",
+    "stock": {
+     "units": 1,
+     "color": null
+    },
+    "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+    "img": "8911d6_8658bb76c2704beab20620b5edb88df0~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_8658bb76c2704beab20620b5edb88df0~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Base en vidrio, Fibra natural fique, estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": true,
+  "aiNamed": true
+ },
+ {
+  "slug": "bahareque-de-mesa",
+  "name": "Bahareque de mesa",
+  "type": "mesa",
+  "typeLabel": "Lámpara de mesa",
+  "price": 1591683,
+  "priceMax": 1591683,
+  "variants": [
+   {
+    "label": null,
+    "price": 1591683,
+    "size": "27 cm ancho × 70 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+    "img": "8911d6_b27847a298dd4ce4bc5398a4ec74aad8~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_12516ee3db0542c59d9dfc4c836e56d6~mv2.png"
+   },
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_7c9c86dc7d014ab0bfe421bcd3cfacfa~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_b27847a298dd4ce4bc5398a4ec74aad8~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_d06b49e2b503444abdae135af70660c0~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_f3fd9e93904d4b3a99ad82ca2b48e784~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_7645e1041d8f4033b8651d74641e01e0~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_f604c8a71e59408fb56ed2f52dc1104c~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_b27847a298dd4ce4bc5398a4ec74aad8~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_12516ee3db0542c59d9dfc4c836e56d6~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_7c9c86dc7d014ab0bfe421bcd3cfacfa~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_d06b49e2b503444abdae135af70660c0~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_f3fd9e93904d4b3a99ad82ca2b48e784~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_7645e1041d8f4033b8651d74641e01e0~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_f604c8a71e59408fb56ed2f52dc1104c~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, 3 piezas de roble acabado mate. Estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "base-en-guasca",
+  "name": "Base en guasca",
+  "type": "mesa",
+  "typeLabel": "Lámpara de mesa",
+  "price": 1242748,
+  "priceMax": 1242748,
+  "variants": [
+   {
+    "label": null,
+    "price": 1242748,
+    "size": "33 cm ancho × 60 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+    "img": "8911d6_e0513a60898f44da9c5bcfbbdfb45c9d~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_7f58f3e2312346cb9ecdaf42737bb8c5~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_065563f37e434b59a8475f6c63a838eb~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_cb2e74572b694b399192848cbcaf03b3~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_196e3b2e4705443d94acf166dc7bc0d0~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_8428de67ceaa4a0fa83be143f7873367~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_4fce9aa914ad4deea55475fef7e65e23~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_e0513a60898f44da9c5bcfbbdfb45c9d~mv2.png"
+   }
+  ],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_e0513a60898f44da9c5bcfbbdfb45c9d~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_4fce9aa914ad4deea55475fef7e65e23~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_8428de67ceaa4a0fa83be143f7873367~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_196e3b2e4705443d94acf166dc7bc0d0~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_cb2e74572b694b399192848cbcaf03b3~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_065563f37e434b59a8475f6c63a838eb~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_7f58f3e2312346cb9ecdaf42737bb8c5~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Estructura liviana en alambre con pintura electrostática, tejido en hilo de yute. contiene 2 piezas torneadas en roble.",
+  "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "base-piedra",
+  "name": "Base piedra",
+  "type": "mesa",
+  "typeLabel": "Lámpara de mesa",
+  "price": 1178389,
+  "priceMax": 1178389,
+  "variants": [
+   {
+    "label": null,
+    "price": 1178389,
+    "size": "103 cm alto × 50 cm ancho",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+    "img": "8911d6_8c3b09c44079449dbd633212bcef3ca0~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_27b61a053ffc4ebb9f350dd1c5ab5535~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_8c3b09c44079449dbd633212bcef3ca0~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_8f692f0f98fc4703870748c1cb2dbc88~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_ce11c58a75c64a3e9e342396bc9675b5~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_4014df3ba36f464a91e6953f42cb48be~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_4b64c3e07b7e4caba693d2364b81af91~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_461561ba1c204b169a0578c9c1230343~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_8c3b09c44079449dbd633212bcef3ca0~mv2.png",
+    "w": 900,
+    "h": 900
+   },
+   {
+    "id": "8911d6_27b61a053ffc4ebb9f350dd1c5ab5535~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_8f692f0f98fc4703870748c1cb2dbc88~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_ce11c58a75c64a3e9e342396bc9675b5~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_4014df3ba36f464a91e6953f42cb48be~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_4b64c3e07b7e4caba693d2364b81af91~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_461561ba1c204b169a0578c9c1230343~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, piedra. Estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+  "customizable": false,
+  "unavailable": true,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "caperuza-cilindro",
+  "name": "Caperuza cilindro",
+  "type": "mesa",
+  "typeLabel": "Lámpara de mesa",
+  "price": 1347396,
+  "priceMax": 1347396,
+  "variants": [
+   {
+    "label": null,
+    "price": 1347396,
+    "size": "27 cm ancho × 50 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+    "img": "8911d6_cdab7bca23774e7c8667cabf2cd7cec7~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_cdab7bca23774e7c8667cabf2cd7cec7~mv2.png"
+   },
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_db9d1da0a6644d3f86d36f806a05ebb0~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_cdf6b3136fa54c6b8d63c92ef7a172dc~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_38488f35d869485e830593ed7984197b~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_e97bb745f8814718ad8afe2ec5d1a38c~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_7367d54ffdb441cfb5dfba4e85f79b59~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_feeb519c5d914b30bf76f2b019c80968~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_cdab7bca23774e7c8667cabf2cd7cec7~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_db9d1da0a6644d3f86d36f806a05ebb0~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_cdf6b3136fa54c6b8d63c92ef7a172dc~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_38488f35d869485e830593ed7984197b~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_e97bb745f8814718ad8afe2ec5d1a38c~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_7367d54ffdb441cfb5dfba4e85f79b59~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_feeb519c5d914b30bf76f2b019c80968~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, 2 piezas de roble acabado mate. Estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "caperuza-redondeada-alta",
+  "name": "Caperuza redondeada alta",
+  "type": "mesa",
+  "typeLabel": "Lámpara de mesa",
+  "price": 1459909,
+  "priceMax": 1459909,
+  "variants": [
+   {
+    "label": null,
+    "price": 1459909,
+    "size": "27 cm ancho × 74 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+    "img": "8911d6_659df4fbcc5449f8b9ab2fbadd1f4624~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_659df4fbcc5449f8b9ab2fbadd1f4624~mv2.png"
+   },
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_80346ebf63d34f4baee57746c6a14c53~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_ddb62603259e433f94efbd0fbd5e0865~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_9107e0c0c277435897379e6b6182f3ed~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_8cc229784a874ce5a81c5e0a3f427a74~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_a7bd7161885e4be1b4a5caf3a2a9cbb5~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_52352914654c45f1bb11bba188a9316e~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_659df4fbcc5449f8b9ab2fbadd1f4624~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_80346ebf63d34f4baee57746c6a14c53~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_ddb62603259e433f94efbd0fbd5e0865~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_9107e0c0c277435897379e6b6182f3ed~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_8cc229784a874ce5a81c5e0a3f427a74~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_a7bd7161885e4be1b4a5caf3a2a9cbb5~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_52352914654c45f1bb11bba188a9316e~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, 2 piezas roble acabado mate. Estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "caperuza-redondeada-baja",
+  "name": "Caperuza redondeada baja",
+  "type": "mesa",
+  "typeLabel": "Lámpara de mesa",
+  "price": 1081090,
+  "priceMax": 1081090,
+  "variants": [
+   {
+    "label": null,
+    "price": 1081090,
+    "size": "20 cm ancho × 45 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+    "img": "8911d6_65037d551b814970a5e5f4e0e1ca9ef9~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_323d334bfe694ed78b141d05ec04d392~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_65037d551b814970a5e5f4e0e1ca9ef9~mv2.jpg"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_4b7cfc58d0074463be92687dae1d0b06~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_89584a969aaa473fa52bf33c54b48a3b~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_08b99e1b5f35462a97caa3aeda5199b3~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_c2c6884dee9f436895579a8e3d4292b8~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_5e6ce7a16f0243bcacf7d0cec6f7f659~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_65037d551b814970a5e5f4e0e1ca9ef9~mv2.jpg",
+    "w": 1091,
+    "h": 1091
+   },
+   {
+    "id": "8911d6_323d334bfe694ed78b141d05ec04d392~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_4b7cfc58d0074463be92687dae1d0b06~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_89584a969aaa473fa52bf33c54b48a3b~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_08b99e1b5f35462a97caa3aeda5199b3~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_c2c6884dee9f436895579a8e3d4292b8~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_5e6ce7a16f0243bcacf7d0cec6f7f659~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, 2 piezas en roble acabado mate. Estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "lampara-de-mesa-en-fique",
+  "name": "Lámpara de mesa en fique",
+  "type": "mesa",
+  "typeLabel": "Lámpara de mesa",
+  "price": 847768,
+  "priceMax": 847768,
+  "variants": [
+   {
+    "label": null,
+    "price": 847768,
+    "size": "60 cm alto × 35 cm ancho",
+    "stock": {
+     "units": 1,
+     "color": "negro"
+    },
+    "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+    "img": "8911d6_896e8f9b6be34d3f8ce647d75b7209c3~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_896e8f9b6be34d3f8ce647d75b7209c3~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": true,
+  "aiNamed": false
+ },
+ {
+  "slug": "modulos-de-vidrio",
+  "name": "Módulos de vidrio",
+  "type": "mesa",
+  "typeLabel": "Lámpara de mesa",
+  "price": 1880033,
+  "priceMax": 1998777,
+  "variants": [
+   {
+    "label": "Grande",
+    "price": 1880033,
+    "size": "40 cm ancho × 80 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+    "img": "8911d6_3f27ca861d92496e8cea710e363cabd3~mv2.png"
+   },
+   {
+    "label": "Pequeño",
+    "price": 1998777,
+    "size": "63 cm alto × 31 cm ancho",
+    "stock": {
+     "units": 1,
+     "color": null
+    },
+    "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+    "img": "8911d6_bd8f5bf823084592bebab5b73758639b~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_bd8f5bf823084592bebab5b73758639b~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_3f27ca861d92496e8cea710e363cabd3~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Base en vidrio, fibra natural fique, 2 módulos en vidrio y estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable encauchetado con clavija e interruptor.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": true,
+  "aiNamed": true
+ },
+ {
+  "slug": "abanico",
+  "name": "Abanico",
+  "type": "aplique",
+  "typeLabel": "Aplique de pared",
+  "price": 716106,
+  "priceMax": 716106,
+  "variants": [
+   {
+    "label": null,
+    "price": 716106,
+    "size": "50 cm ancho × 79 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado para instalación interna en pared.",
+    "img": "8911d6_33490ae89ee64fab9787a2ef2ab12716~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_33490ae89ee64fab9787a2ef2ab12716~mv2.png"
+   },
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_ae2ac1b2f37f48dc86aba4bd7c58a2e0~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_a8fd249cd88d4f988928e4070680faec~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_a6e6f2f6dcef4c63a50b998209f67010~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_bc72cdffff0c44aa9ea9b86b231c3d5f~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_da53a99f42ad40d1a54a7b972c9decaf~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_83d016cc47a443e9a525dde3140d45ab~mv2.png"
+   }
+  ],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_33490ae89ee64fab9787a2ef2ab12716~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_ae2ac1b2f37f48dc86aba4bd7c58a2e0~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_a8fd249cd88d4f988928e4070680faec~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_a6e6f2f6dcef4c63a50b998209f67010~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_bc72cdffff0c44aa9ea9b86b231c3d5f~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_da53a99f42ad40d1a54a7b972c9decaf~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_83d016cc47a443e9a525dde3140d45ab~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, estructura liviana en alambre con estructura electrostática, contiene soporte para instalación en pared.",
+  "includes": "Portalámparas, cable encauchetado para instalación interna en pared.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "azahar",
+  "name": "Azahar",
+  "type": "aplique",
+  "typeLabel": "Aplique de pared",
+  "price": 708341,
+  "priceMax": 708341,
+  "variants": [
+   {
+    "label": null,
+    "price": 708341,
+    "size": "40 cm ancho × 40 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado para instalación interna en pared.",
+    "img": "8911d6_9e1ea2aca1ec498d97445b6e2d0b89af~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_9e1ea2aca1ec498d97445b6e2d0b89af~mv2.png"
+   },
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_6a0914f6b5504dcc9c2a4289c7fbdff9~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_38f7eb986d04486f84c5dc3a895d71fe~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_611196a0e93048c1973fcc8495641424~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_9c663f78aa86487f8d0bb1cba54e750f~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_eabd34c8699141edb67b5f2cf25e81f5~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_35f2e9b150c2456eb86aafcd9baca3e4~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_9e1ea2aca1ec498d97445b6e2d0b89af~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_6a0914f6b5504dcc9c2a4289c7fbdff9~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_38f7eb986d04486f84c5dc3a895d71fe~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_611196a0e93048c1973fcc8495641424~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_9c663f78aa86487f8d0bb1cba54e750f~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_35f2e9b150c2456eb86aafcd9baca3e4~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_eabd34c8699141edb67b5f2cf25e81f5~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, contiene 1 pieza torneada en roble acabado mate, estructura en alambre con pintura electrostática y soporte para instalación en pared.",
+  "includes": "Portalámparas, cable encauchetado para instalación interna en pared.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "cartucho",
+  "name": "Cartucho",
+  "type": "aplique",
+  "typeLabel": "Aplique de pared",
+  "price": 557063,
+  "priceMax": 557063,
+  "variants": [
+   {
+    "label": null,
+    "price": 557063,
+    "size": "33 cm ancho × 37 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado para instalación interna en pared.",
+    "img": "8911d6_b4e7fe530f2a42b493ca735bd9b95df8~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_b4e7fe530f2a42b493ca735bd9b95df8~mv2.png"
+   },
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_96280cdb20804a3ca1f9dd0c4d9a775e~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_2e31287309be43c1af7dcd27ea571f53~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_1c46af7c1bb04c0c810aacf1fc3aff31~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_30b483bf658c42c38da5d6597bc0cb44~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_d9c9d340dcaa4d409a963061377479f0~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_061f3ed88f7b4ace89446b42e5059366~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_b4e7fe530f2a42b493ca735bd9b95df8~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_96280cdb20804a3ca1f9dd0c4d9a775e~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_2e31287309be43c1af7dcd27ea571f53~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_1c46af7c1bb04c0c810aacf1fc3aff31~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_30b483bf658c42c38da5d6597bc0cb44~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_d9c9d340dcaa4d409a963061377479f0~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_061f3ed88f7b4ace89446b42e5059366~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, estructura liviana en alambre con pintura electrostática.",
+  "includes": "Portalámparas, cable encauchetado para instalación interna en pared.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "panal",
+  "name": "Panal",
+  "type": "aplique",
+  "typeLabel": "Aplique de pared",
+  "price": 638947,
+  "priceMax": 638947,
+  "variants": [
+   {
+    "label": null,
+    "price": 638947,
+    "size": "20 cm ancho × 60 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado para instalación interna en pared.",
+    "img": "8911d6_c342724405e24b6dacb5a3dc54378207~mv2.png"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_c342724405e24b6dacb5a3dc54378207~mv2.png"
+   },
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_2d7341555f4e4cd4b0a32a20243aee73~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_b128444782824e92bba01f7628b7c79b~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_3ded8b4dc90747f1be18ece1ece8e0ec~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_ca3045adcd7c48d7afa617193ab972a1~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_b01ce916ccc146fd990700570e8651b8~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_02d983d7195946f183ecc9dfe3e25415~mv2.png"
+   }
+  ],
+  "defaultColor": "moreno",
+  "images": [
+   {
+    "id": "8911d6_c342724405e24b6dacb5a3dc54378207~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_2d7341555f4e4cd4b0a32a20243aee73~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_b128444782824e92bba01f7628b7c79b~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_3ded8b4dc90747f1be18ece1ece8e0ec~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_ca3045adcd7c48d7afa617193ab972a1~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_b01ce916ccc146fd990700570e8651b8~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_02d983d7195946f183ecc9dfe3e25415~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, una pieza torneada en roble acabado mate. estructura liviana en alambre con pintura electrostática y herraje para instalación en pared.",
+  "includes": "Portalámparas, cable encauchetado para instalación interna en pared.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "santa-fe",
+  "name": "Santa Fe",
+  "type": "aplique",
+  "typeLabel": "Aplique de pared",
+  "price": 557987,
+  "priceMax": 557987,
+  "variants": [
+   {
+    "label": null,
+    "price": 557987,
+    "size": "33 cm ancho × 30 cm alto",
+    "stock": null,
+    "includes": "Portalámparas, cable encauchetado para instalación interna en pared.",
+    "img": "8911d6_2b7398995afe4e76b1d43fa59d62745d~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_ae841de37fe04e4e816392ae6db725ac~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_3f1d9b6aa70c4282b91298480b2fe9e5~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_9c8b6352c6f34b249a5d59a80c61c94e~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_0a05dd346d53409696d970976e682c20~mv2.png"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_76313b50f9e04c0dafe6b33aa03fb22c~mv2.png"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_924b4f21b9f74c37ae524ba7667209db~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_2b7398995afe4e76b1d43fa59d62745d~mv2.jpg"
+   }
+  ],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_2b7398995afe4e76b1d43fa59d62745d~mv2.jpg",
+    "w": 1109,
+    "h": 1076
+   },
+   {
+    "id": "8911d6_0a05dd346d53409696d970976e682c20~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_ae841de37fe04e4e816392ae6db725ac~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_924b4f21b9f74c37ae524ba7667209db~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_76313b50f9e04c0dafe6b33aa03fb22c~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_9c8b6352c6f34b249a5d59a80c61c94e~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_3f1d9b6aa70c4282b91298480b2fe9e5~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural yute, contiene 1 pieza torneada en roble acabado mate, estructura liviana en alambre con pintura electrostática y herraje para instalación en pared.",
+  "includes": "Portalámparas, cable encauchetado para instalación interna en pared.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "bandeja-de-aves",
+  "name": "Bandeja de aves",
+  "type": "objeto",
+  "typeLabel": "Objeto",
+  "price": 401170,
+  "priceMax": 401170,
+  "variants": [
+   {
+    "label": null,
+    "price": 401170,
+    "size": "37 cm ancho × 50 cm largo × 2 cm alto",
+    "stock": null,
+    "includes": "",
+    "img": "8911d6_dcab3b51d8c24b769219d35f3b251a9f~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_dcab3b51d8c24b769219d35f3b251a9f~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_ebfd8174a0024415b38416308430e894~mv2.jpg",
+    "w": 2250,
+    "h": 2250
+   },
+   {
+    "id": "8911d6_fd2bb20c7c0141f49cdf1bbd21ebd13e~mv2.jpg",
+    "w": 2250,
+    "h": 2250
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Tela de Yute estampada, roble con acabado mate y bordada a mano.",
+  "includes": "",
+  "customizable": true,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "cuadro",
+  "name": "Cuadro",
+  "type": "objeto",
+  "typeLabel": "Objeto",
+  "price": 766090,
+  "priceMax": 766090,
+  "variants": [
+   {
+    "label": null,
+    "price": 766090,
+    "size": "80 cm ancho × 120 cm alto",
+    "stock": null,
+    "includes": "Un cuadro.",
+    "img": "8911d6_6f4249573bb04221adc375a10a8ca84d~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_6f4249573bb04221adc375a10a8ca84d~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_8d35c61b06344d3b8cdbb3abef046102~mv2.jpeg",
+    "w": 1200,
+    "h": 1600
+   },
+   {
+    "id": "8911d6_463991b9285d4a69864b28b10bd26355~mv2.jpeg",
+    "w": 1200,
+    "h": 1600
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Tela de Yute estampada y bordada a mano.",
+  "includes": "Un cuadro.",
+  "customizable": true,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ },
+ {
+  "slug": "cuadro-circasia",
+  "name": "Cuadro Circasia",
+  "type": "objeto",
+  "typeLabel": "Objeto",
+  "price": 1981872,
+  "priceMax": 1981872,
+  "variants": [
+   {
+    "label": null,
+    "price": 1981872,
+    "size": "130 cm ancho × 200 cm alto",
+    "stock": {
+     "units": 1,
+     "color": null
+    },
+    "includes": "Un cuadro.",
+    "img": "8911d6_b68ad8db350a4e00b0b90f4093e06927~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_b68ad8db350a4e00b0b90f4093e06927~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Tela de yute estampada y bordada a mano.",
+  "includes": "Un cuadro.",
+  "customizable": true,
+  "unavailable": false,
+  "inStock": true,
+  "aiNamed": false
+ },
+ {
+  "slug": "cuadro-cocora",
+  "name": "Cuadro Cocora",
+  "type": "objeto",
+  "typeLabel": "Objeto",
+  "price": 1981872,
+  "priceMax": 1981872,
+  "variants": [
+   {
+    "label": null,
+    "price": 1981872,
+    "size": "130 cm ancho × 200 cm alto",
+    "stock": {
+     "units": 1,
+     "color": null
+    },
+    "includes": "Un cuadro.",
+    "img": "8911d6_56d0f17f2b514acaa09ede247ec40cf1~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_56d0f17f2b514acaa09ede247ec40cf1~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Tela de Yute estampada y bordada a mano.",
+  "includes": "Un cuadro.",
+  "customizable": true,
+  "unavailable": false,
+  "inStock": true,
+  "aiNamed": false
+ },
+ {
+  "slug": "cuadro-cocora-doble",
+  "name": "Cuadro Cocora doble",
+  "type": "objeto",
+  "typeLabel": "Objeto",
+  "price": 1981872,
+  "priceMax": 1981872,
+  "variants": [
+   {
+    "label": null,
+    "price": 1981872,
+    "size": "130 cm ancho × 200 cm alto",
+    "stock": {
+     "units": 1,
+     "color": null
+    },
+    "includes": "Un cuadro.",
+    "img": "8911d6_280293043bc54a06b58b4b28250bf3cb~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_280293043bc54a06b58b4b28250bf3cb~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Tela de Yute estampada y bordada a mano.",
+  "includes": "Un cuadro.",
+  "customizable": true,
+  "unavailable": false,
+  "inStock": true,
+  "aiNamed": false
+ },
+ {
+  "slug": "cuadro-palmeras",
+  "name": "Cuadro palmeras",
+  "type": "objeto",
+  "typeLabel": "Objeto",
+  "price": 1981872,
+  "priceMax": 1981872,
+  "variants": [
+   {
+    "label": null,
+    "price": 1981872,
+    "size": "130 cm ancho × 200 cm alto",
+    "stock": {
+     "units": 1,
+     "color": null
+    },
+    "includes": "Un cuadro.",
+    "img": "8911d6_04263f38a0744b139b807891942fb0c8~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_04263f38a0744b139b807891942fb0c8~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Tela de Yute estampada y bordada a mano.",
+  "includes": "Un cuadro.",
+  "customizable": true,
+  "unavailable": false,
+  "inStock": true,
+  "aiNamed": false
+ },
+ {
+  "slug": "cuadros-bordados",
+  "name": "Cuadros bordados",
+  "type": "objeto",
+  "typeLabel": "Objeto",
+  "price": 891808,
+  "priceMax": 891808,
+  "variants": [
+   {
+    "label": null,
+    "price": 891808,
+    "size": "100 cm ancho × 120 cm alto",
+    "stock": null,
+    "includes": "2 cuadros decorativos.",
+    "img": "8911d6_5399ef9874e44cfab9e8f727e0c9e82b~mv2.jpg"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_5399ef9874e44cfab9e8f727e0c9e82b~mv2.jpg",
+    "w": 754,
+    "h": 754
+   }
+  ],
+  "sizeNotes": [
+   "Grande: 100 cm ancho x 120 cm alto.",
+   "Pequeño: 80 cm ancho x 120 cm alto.",
+   "En ambos cuadros, los flecos miden 50 cm de largo, por lo que el cuadro con flecos tiene una longitud total de 170 cm."
+  ],
+  "sizeOption": [
+   "Grande",
+   "Pequeño"
+  ],
+  "materials": "Tela de yute estampada y bordada a mano.",
+  "includes": "2 cuadros decorativos.",
+  "customizable": true,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": true
+ },
+ {
+  "slug": "frutero",
+  "name": "Frutero",
+  "type": "objeto",
+  "typeLabel": "Objeto",
+  "price": 232928,
+  "priceMax": 299016,
+  "variants": [
+   {
+    "label": "Pequeño",
+    "price": 232928,
+    "size": "13 cm ancho × 9 cm alto",
+    "stock": null,
+    "includes": "",
+    "img": "8911d6_a64837f9ab774412bc828b4fc1274da8~mv2.png"
+   },
+   {
+    "label": "Grande",
+    "price": 299016,
+    "size": "25 cm ancho × 22 cm alto",
+    "stock": null,
+    "includes": "",
+    "img": "8911d6_1c71d0db122a4d669a1b1c9290c22649~mv2.jpg"
+   }
+  ],
+  "colors": [
+   {
+    "name": "Chocolate",
+    "hex": "#381819",
+    "img": "8911d6_a64837f9ab774412bc828b4fc1274da8~mv2.png"
+   },
+   {
+    "name": "Moreno",
+    "hex": "#C2A98A",
+    "img": "8911d6_24e0a76b2d3447b78d5d427ffc7cffdf~mv2.png"
+   },
+   {
+    "name": "Natural",
+    "hex": "#E8DAB8",
+    "img": "8911d6_90035564fdfd4434bda8dbed3b90a6a5~mv2.png"
+   },
+   {
+    "name": "Negro",
+    "hex": "#1C1C1C",
+    "img": "8911d6_752def12bed245928e63a77ce3abf265~mv2.jpg"
+   },
+   {
+    "name": "Oliva",
+    "hex": "#808000",
+    "img": "8911d6_2a68fe95da274e378337f30ba7be0d23~mv2.jpg"
+   },
+   {
+    "name": "Terracota",
+    "hex": "#A3471B",
+    "img": "8911d6_7e8df157e59a4ab89179645ad86b2380~mv2.png"
+   },
+   {
+    "name": "Yute",
+    "hex": "#DEB887",
+    "img": "8911d6_41b15e6235ce42298dd7c0c7ab09d565~mv2.png"
+   }
+  ],
+  "defaultColor": "natural",
+  "images": [
+   {
+    "id": "8911d6_a64837f9ab774412bc828b4fc1274da8~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_7e8df157e59a4ab89179645ad86b2380~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_90035564fdfd4434bda8dbed3b90a6a5~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_752def12bed245928e63a77ce3abf265~mv2.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "id": "8911d6_2a68fe95da274e378337f30ba7be0d23~mv2.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "id": "8911d6_41b15e6235ce42298dd7c0c7ab09d565~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_24e0a76b2d3447b78d5d427ffc7cffdf~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_1c71d0db122a4d669a1b1c9290c22649~mv2.jpg",
+    "w": 1196,
+    "h": 1196
+   },
+   {
+    "id": "8911d6_cfb3030b668e41c58506ce633144cccc~mv2.jpg",
+    "w": 1066,
+    "h": 1066
+   },
+   {
+    "id": "8911d6_f375370b058f4572a4aa4d71052f46a1~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_18a065c6464f4e5e8d752e2703db940c~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Fibra natural fique, estructura liviana en alambre con pintura electrostática.",
+  "includes": "",
+  "customizable": true,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": true
+ },
+ {
+  "slug": "matero-colgante",
+  "name": "Matero colgante",
+  "type": "objeto",
+  "typeLabel": "Objeto",
+  "price": 421202,
+  "priceMax": 421202,
+  "variants": [
+   {
+    "label": null,
+    "price": 421202,
+    "size": "40 cm ancho × 20 cm alto",
+    "stock": {
+     "units": 3,
+     "color": null
+    },
+    "includes": "",
+    "img": "8911d6_bcdef337900841e988ba05cd7c987e2a~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_bcdef337900841e988ba05cd7c987e2a~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_4c48634c76964fc09fbb317b785070d6~mv2.png",
+    "w": 1086,
+    "h": 1448
+   },
+   {
+    "id": "8911d6_23498e341a2d4950b7bbe1d12d36089d~mv2.png",
+    "w": 1086,
+    "h": 1448
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Estructura metálica y tejido en hilaza de algodón en técnica de macramé.",
+  "includes": "",
+  "customizable": true,
+  "unavailable": false,
+  "inStock": true,
+  "aiNamed": true
+ },
+ {
+  "slug": "set-de-dos-cuadros-logo",
+  "name": "Set de dos cuadros logo",
+  "type": "objeto",
+  "typeLabel": "Objeto",
+  "price": 3963744,
+  "priceMax": 3963744,
+  "variants": [
+   {
+    "label": null,
+    "price": 3963744,
+    "size": "130 cm ancho × 200 cm alto",
+    "stock": {
+     "units": 2,
+     "color": null
+    },
+    "includes": "Dos cuadros decorativos.",
+    "img": "8911d6_19c11ebe98ed4cbd9803d802d5a4e4a2~mv2.png"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_19c11ebe98ed4cbd9803d802d5a4e4a2~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_756e77a9ce9b4dd49184026de6ead02c~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_cbed56564af24b41874b33287b2a8e05~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Tela de Yute estampada y bordada a mano.",
+  "includes": "Dos cuadros decorativos.",
+  "customizable": true,
+  "unavailable": false,
+  "inStock": true,
+  "aiNamed": false
+ },
+ {
+  "slug": "cable-de-madera",
+  "name": "Cable de madera",
+  "type": "accesorio",
+  "typeLabel": "Accesorio",
+  "price": 405900,
+  "priceMax": 423800,
+  "variants": [
+   {
+    "label": "Rombo y óvalo",
+    "price": 405900,
+    "size": "1 metro de largo",
+    "stock": null,
+    "includes": "1 metro de accesorios en formas de rombo y óvalo. 15 unidades grandes.",
+    "img": "8911d6_b5e69bf650b5448f9fb6ae245782a9fc~mv2.png"
+   },
+   {
+    "label": "Rombo, lenteja y óvalo",
+    "price": 414850,
+    "size": "1 metro de largo",
+    "stock": null,
+    "includes": "1 metro de accesorios en formas de rombo, lenteja y óvalo. Incluye 18 unidades pequeñas.",
+    "img": "8911d6_be3c1e837fc44db694ce4b2e4900acff~mv2.png"
+   },
+   {
+    "label": "Esferas",
+    "price": 423800,
+    "size": "",
+    "stock": null,
+    "includes": "1 metro de accesorios en formas de esferas., incluye 20 unidades.",
+    "img": "8911d6_28d03730cdcb4de78be8a67c5f547c97~mv2.jpg"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_28d03730cdcb4de78be8a67c5f547c97~mv2.jpg",
+    "w": 634,
+    "h": 634
+   },
+   {
+    "id": "8911d6_b5e69bf650b5448f9fb6ae245782a9fc~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_838070a70917472b8ba7a40aca4f8849~mv2.jpg",
+    "w": 1254,
+    "h": 1188
+   },
+   {
+    "id": "8911d6_be3c1e837fc44db694ce4b2e4900acff~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Madera acabado mate.",
+  "includes": "1 metro de accesorios en formas de esferas., incluye 20 unidades.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": true
+ },
+ {
+  "slug": "cable-de-vidrio",
+  "name": "Cable de vidrio",
+  "type": "accesorio",
+  "typeLabel": "Accesorio",
+  "price": 480000,
+  "priceMax": 792500,
+  "variants": [
+   {
+    "label": "Esferas",
+    "price": 480000,
+    "size": "1 metro de largo",
+    "stock": null,
+    "includes": "1 metro de accesorios en formas de esferas 5 cm de diámetro. Incluye 20 unidades.",
+    "img": "8911d6_d85abeea7bbc4af9b42605824f1aab6f~mv2.png"
+   },
+   {
+    "label": "Óvalo",
+    "price": 690000,
+    "size": "1 metro de largo",
+    "stock": null,
+    "includes": "1 metro de accesorios en forma de óvalo. Incluye 12 unidades.",
+    "img": "8911d6_640a5b8d3a894cef87e5290c691c9ade~mv2.png"
+   },
+   {
+    "label": "Rombo y lágrima",
+    "price": 712500,
+    "size": "1 metro de largo",
+    "stock": null,
+    "includes": "1 metro de accesorios en formas de rombo pequeño y óvalo lágrima. Incluye 14 unidades.",
+    "img": "8911d6_a5ef3be3d7ed4f1b88d048ca37dbb0c6~mv2.png"
+   },
+   {
+    "label": "Óvalo, plato y rombo",
+    "price": 792500,
+    "size": "1 metro de largo",
+    "stock": null,
+    "includes": "1 metro de accesorios en formas de óvalo,plato y rombo. Incluye 15 unidades.",
+    "img": "8911d6_e1ede9063cec4546a99ea6cd59e5c315~mv2.jpg"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_d85abeea7bbc4af9b42605824f1aab6f~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_e1ede9063cec4546a99ea6cd59e5c315~mv2.jpg",
+    "w": 1154,
+    "h": 1154
+   },
+   {
+    "id": "8911d6_a5ef3be3d7ed4f1b88d048ca37dbb0c6~mv2.png",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "id": "8911d6_640a5b8d3a894cef87e5290c691c9ade~mv2.png",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "Vidrio",
+  "includes": "1 metro de accesorios en formas de esferas 5 cm de diámetro. Incluye 20 unidades.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": true
+ },
+ {
+  "slug": "cable-textil",
+  "name": "Cable textil",
+  "type": "accesorio",
+  "typeLabel": "Accesorio",
+  "price": 26250,
+  "priceMax": 26250,
+  "variants": [
+   {
+    "label": null,
+    "price": 26250,
+    "size": "1 metro de largo",
+    "stock": null,
+    "includes": "1 metro de cable textil con guaya.",
+    "img": "8911d6_0501db089d4e4d1db8d0ea64d29b7d2b~mv2.jpeg"
+   }
+  ],
+  "colors": [],
+  "defaultColor": null,
+  "images": [
+   {
+    "id": "8911d6_0501db089d4e4d1db8d0ea64d29b7d2b~mv2.jpeg",
+    "w": 800,
+    "h": 800
+   }
+  ],
+  "sizeNotes": [],
+  "sizeOption": null,
+  "materials": "",
+  "includes": "1 metro de cable textil con guaya.",
+  "customizable": false,
+  "unavailable": false,
+  "inStock": false,
+  "aiNamed": false
+ }
+]

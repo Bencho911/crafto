@@ -1,0 +1,110 @@
+---
+import Base from "../layouts/Base.astro";
+import Img from "../components/Img.astro";
+import Cotizar from "../components/Cotizar.astro";
+import Faq from "../components/Faq.astro";
+import { preguntas } from "../data/content";
+import { altPieza, portada, producto, site, wa } from "../data/site";
+import { fill, m } from "../lib/img";
+
+const lampara = producto("flor");
+const foto = portada(lampara);
+---
+<Base
+  title="Contacto y cotizaciones"
+  description={`Cotiza tu lámpara o tu proyecto con Crafto. WhatsApp ${site.phone}, correo y showroom en ${site.address.street}, ${site.address.city}. ${site.appointment}`}
+  ground="dia"
+  image={m("82e99c6c").id}
+  waText="Hola, quiero cotizar con Crafto"
+>
+  <header class="wrap page-top con__head" data-set-ground="dia">
+    <div class="con__titulo">
+      <h1 class="t-1" data-lines="load">Toda gran creación comienza con una conversación</h1>
+      <p class="lede">Cuéntanos tu idea y hagámosla realidad.</p>
+    </div>
+    <div class="con__lampara tile" data-sway-hover>
+      <img
+        src={fill(foto, 800, 800)}
+        srcset={[480, 640, 800, 1000].map((w) => `${fill(foto, w, w)} ${w}w`).join(", ")}
+        sizes="(min-width: 900px) 30vw, 1px"
+        width="800" height="800" loading="lazy" decoding="async" data-sway="1.2"
+        alt={altPieza(lampara)}
+      />
+    </div>
+  </header>
+
+  <section class="section--tight con__form" data-set-ground="dia">
+    <div class="wrap aparte">
+      <div class="aparte__head">
+        <h2 class="t-2" data-lines>Cotiza tu lámpara o tu proyecto</h2>
+        <p class="soft">Llena el formulario o escríbenos directo por el canal que prefieras.</p>
+        <dl class="deflist con__canales">
+          <div>
+            <dt>WhatsApp</dt>
+            <dd><a class="link" href={wa("Hola, quiero cotizar con Crafto")} target="_blank" rel="noopener">{site.phone}</a></dd>
+          </div>
+          <div>
+            <dt>Correo</dt>
+            <dd><a class="link" href={`mailto:${site.email}`}>{site.email}</a></dd>
+          </div>
+          <div>
+            <dt>Instagram</dt>
+            <dd><a class="link" href={site.instagram} target="_blank" rel="noopener">{site.instagramHandle}</a></dd>
+          </div>
+        </dl>
+      </div>
+      <Cotizar />
+    </div>
+  </section>
+
+  <section class="section" data-set-ground="noche">
+    <div class="wrap con__visita">
+      <figure class="foto" data-reveal>
+        <Img k="82e99c6c" ratio={3 / 2} alt="El taller de Crafto: artesanos trabajando entre lámparas tejidas" sizes="(min-width: 900px) 56vw, 92vw" data-parallax="0.05" />
+      </figure>
+      <div class="con__visita-texto">
+        <h2 class="t-2" data-lines>Visítanos en el showroom</h2>
+        <address class="lede">
+          {site.address.street}<br />{site.address.city}, {site.address.region}
+        </address>
+        <p class="soft">{site.hours}<br />{site.appointment}</p>
+        <div class="btns">
+          <a class="btn" href={wa("Hola, quiero agendar una visita al showroom de Crafto")} target="_blank" rel="noopener">Agendar una visita</a>
+          <a class="btn btn--ghost" href={site.mapUrl} target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" data-set-ground="dia">
+    <div class="wrap aparte aparte--corta">
+      <div class="aparte__head">
+        <h2 class="t-2" data-lines>Preguntas frecuentes</h2>
+        <p class="soft">¿No está la tuya? <a class="link" href={wa()} target="_blank" rel="noopener">Escríbenos por WhatsApp</a>.</p>
+      </div>
+      <Faq items={preguntas} />
+    </div>
+  </section>
+</Base>
+
+<style is:global>
+  .con__head { display: grid; gap: 2rem; padding-bottom: clamp(1rem, 3vw, 2.5rem); }
+  .con__titulo { display: grid; gap: 1.75rem; align-content: start; }
+  .con__titulo h1 { max-width: 14ch; }
+  /* La lámpara cuelga del borde inferior de la cabecera; en pantallas pequeñas se omite para llegar antes al formulario */
+  .con__lampara { display: none; }
+  .con__canales { width: 100%; margin-top: 0.5rem; }
+  .con__canales > div { padding-block: 1.1rem; gap: 0.2rem; }
+  .con__canales dt { font: 600 var(--step--1)/1.3 var(--font-text); color: var(--soft); padding: 0; }
+  .con__canales dd { color: var(--fg); font-size: var(--step-1); line-height: 1.3; overflow-wrap: anywhere; }
+  .con__visita { display: grid; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+  .con__visita .foto { aspect-ratio: 3 / 2; }
+  .con__visita-texto { display: grid; gap: 1.4rem; justify-items: start; }
+  .con__visita address { font-style: normal; }
+  @media (min-width: 900px) {
+    .con__head { grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: start; }
+    .con__titulo { grid-column: 1 / span 8; }
+    .con__lampara { display: block; grid-column: 9 / span 4; margin-top: calc(-1 * clamp(3rem, 9vw, 8rem)); margin-bottom: -6rem; }
+    .con__visita { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  }
+</style>

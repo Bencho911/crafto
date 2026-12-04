@@ -1,0 +1,38 @@
+---
+/* Los cuatro pasos de un encargo. El cable se dibuja con el scroll y cada cuenta se enciende al llegar. */
+import { pasos } from "../data/content";
+---
+<div class="pasos" data-draw>
+  <span class="draw__line" aria-hidden="true"></span>
+  <ol>
+    {pasos.map((p, i) => (
+      <li class="paso" data-bead>
+        <span class="paso__n num" aria-hidden="true">{i + 1}</span>
+        <h3 class="t-3">{p.titulo}</h3>
+        <p>{p.texto}</p>
+      </li>
+    ))}
+  </ol>
+</div>
+
+<style>
+  .pasos { position: relative; padding-left: 3.5rem; }
+  .pasos ol { display: grid; gap: clamp(2.5rem, 6vw, 4.5rem); }
+  .pasos::before, .draw__line { content: ""; position: absolute; left: 1rem; top: 0.4rem; bottom: 0.4rem; width: 1px; }
+  .pasos::before { background: var(--line); }
+  .draw__line { background: var(--accent); transform-origin: 50% 0; }
+  .paso { position: relative; display: grid; gap: 0.6rem; max-width: 34rem; }
+  .paso p { color: var(--soft); transition: color 0.4s ease; }
+  .paso h3 { opacity: 0.45; transition: opacity 0.4s ease; }
+  .paso__n {
+    position: absolute; left: -3.5rem; top: -0.1rem; width: 2rem; height: 2rem; border-radius: 50%;
+    display: grid; place-items: center; font: 600 0.8125rem/1 var(--font-text);
+    background: var(--bg); color: var(--soft); box-shadow: inset 0 0 0 1px var(--line);
+    transition: background-color 0.4s ease, color 0.4s ease, box-shadow 0.4s ease;
+  }
+  .paso.is-on h3 { opacity: 1; }
+  .paso.is-on p { color: var(--fg); }
+  .paso.is-on .paso__n { background: var(--accent); color: var(--on-accent); box-shadow: 0 0 0 6px color-mix(in oklab, var(--accent) 18%, transparent); }
+  :global(html:not(.js)) .paso h3 { opacity: 1; }
+  :global(html:not(.js)) .draw__line { display: none; }
+</style>

@@ -1,0 +1,94 @@
+---
+import Base from "../layouts/Base.astro";
+import Img from "../components/Img.astro";
+import { proyectos, ambientes } from "../data/content";
+import { m } from "../lib/img";
+---
+<Base
+  title="Proyectos: lámparas a la medida para hoteles, cafés y casas"
+  description="Lámparas tejidas a mano a la medida para el Hotel Intercontinental Medellín, Café Quindío y estudios de arquitectura e interiorismo."
+  ground="noche"
+  image={m("99079363").id}
+>
+  <header class="wrap page-top pry__head" data-set-ground="noche">
+    <h1 class="t-1" data-lines="load">Proyectos</h1>
+    <p class="lede">Lámparas hechas a la medida para hoteles, cafés, restaurantes y casas. Estos son algunos de los espacios donde ya están encendidas.</p>
+  </header>
+
+  <div data-set-ground="noche">
+    {proyectos.map((pr, i) => (
+      <article class={`wrap pry ${i % 2 ? "pry--inv" : ""}`}>
+        <figure class="foto pry__a" data-reveal>
+          <Img k={pr.fotos[0].k} ratio={4 / 5} alt={pr.fotos[0].alt} sizes="(min-width: 900px) 46vw, 92vw" eager={i === 0} data-parallax="0.05" />
+        </figure>
+        <div class="pry__texto">
+          <p class="soft">{pr.tipo}</p>
+          <h2 class="t-2" data-lines>{pr.nombre}</h2>
+          <p class="lede">{pr.texto}</p>
+          {pr.fotos.length > 1 && (
+            <div class="pry__mas">
+              {pr.fotos.slice(1, 3).map((f) => (
+                <figure class="foto" data-reveal>
+                  <Img k={f.k} ratio={1} alt={f.alt} sizes="(min-width: 900px) 20vw, 44vw" />
+                </figure>
+              ))}
+            </div>
+          )}
+        </div>
+      </article>
+    ))}
+  </div>
+
+  <section class="section" data-set-ground="dia">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="t-2" data-lines>Más espacios con piezas de Crafto</h2>
+        <p class="soft">Casas, restaurantes y hoteles.</p>
+      </div>
+      <div class="pry__muro">
+        {ambientes.map((f) => {
+          const foto = m(f.k);
+          return (
+            <figure class="foto" data-reveal>
+              <Img foto={foto} alt={f.alt} sizes="(min-width: 900px) 22vw, 46vw" max={900} />
+            </figure>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap pry__cta" data-set-ground="dia">
+    <h2 class="t-1" data-lines>¿Tienes un proyecto en marcha?</h2>
+    <p class="lede">Cuéntanos el espacio y las medidas. Diseñamos y tejemos la pieza desde el concepto hasta la entrega.</p>
+    <div class="btns">
+      <a class="btn" href="/contacto/">Cotizar un proyecto</a>
+      <a class="btn btn--ghost" href="/a-la-medida/">Cómo trabajamos</a>
+    </div>
+  </section>
+</Base>
+
+<style is:global>
+  .pry__head { display: grid; gap: 1.5rem; padding-bottom: clamp(3rem, 8vw, 7rem); }
+  .pry__head .lede { max-width: 40ch; }
+  .pry { display: grid; gap: clamp(1.75rem, 4vw, 3.5rem); padding-bottom: clamp(5rem, 12vw, 11rem); }
+  .pry__a { aspect-ratio: 4 / 5; }
+  .pry__texto { display: grid; gap: 1.25rem; align-content: start; }
+  .pry__texto h2 { max-width: 13ch; }
+  .pry__mas { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; margin-top: clamp(1.5rem, 4vw, 3rem); }
+  .pry__mas .foto { aspect-ratio: 1; }
+  .pry__muro { columns: 2; column-gap: 1rem; }
+  .pry__muro .foto { break-inside: avoid; margin: 0 0 1rem; }
+  .pry__muro .foto img { height: auto; }
+  .pry__cta { display: grid; gap: 1.5rem; justify-items: start; }
+  .pry__cta h2 { max-width: 14ch; }
+  @media (min-width: 900px) {
+    .pry { grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: start; }
+    .pry__a { grid-column: 1 / span 6; }
+    .pry__texto { grid-column: 8 / span 5; position: sticky; top: calc(var(--header-h) + 2rem); padding-top: 2rem; }
+    .pry--inv .pry__a { grid-column: 7 / span 6; grid-row: 1; }
+    .pry--inv .pry__texto { grid-column: 1 / span 5; grid-row: 1; }
+    .pry__muro { columns: 4; column-gap: 1.5rem; }
+    .pry__muro .foto { margin-bottom: 1.5rem; }
+  }
+</style>

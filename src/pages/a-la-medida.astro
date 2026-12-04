@@ -1,0 +1,102 @@
+---
+import Base from "../layouts/Base.astro";
+import Img from "../components/Img.astro";
+import Pasos from "../components/Pasos.astro";
+import Cotizar from "../components/Cotizar.astro";
+import { fibras, site } from "../data/site";
+import { m } from "../lib/img";
+
+const decisiones = [
+  { t: "La forma", d: "Partimos de una pieza de la colección o de tu propio diseño." },
+  { t: "El tamaño", d: "Desde un aplique de 30 cm hasta una lámpara de gran formato para un lobby." },
+  { t: "La fibra", d: "Fique, yaré o yute, sobre una estructura liviana de alambre con pintura electrostática." },
+  { t: "El color", d: `El fique se trabaja en ${fibras.length} colores: ${fibras.map((f) => f.name.toLowerCase()).join(", ")}.` },
+];
+---
+<Base
+  title="Lámparas a la medida para hoteles, restaurantes y casas"
+  description="Diseñamos y tejemos a mano la lámpara que tu proyecto necesita: forma, tamaño, fibra y color. Te acompañamos desde el concepto hasta la entrega."
+  ground="dia"
+  image={m("c62f4df7").id}
+>
+  <header class="wrap page-top med__head" data-set-ground="dia">
+    <h1 class="t-1" data-lines="load">Iluminación hecha a la medida para proyectos que buscan diferenciarse</h1>
+    <div class="med__intro">
+      <p class="lede">Diseñamos y desarrollamos piezas a la medida y acompañamos cada proyecto desde el concepto hasta su ejecución.</p>
+      <p><a class="btn" href="#cotizar">Cotizar un proyecto</a></p>
+    </div>
+  </header>
+
+  <figure class="wrap med__foto">
+    <div class="foto" data-reveal>
+      <Img k="c62f4df7" ratio={16 / 9} alt="Dos lámparas de mesa tejidas en fique negro sobre un fondo ámbar" sizes="92vw" eager data-parallax="0.06" />
+    </div>
+  </figure>
+
+  <section class="section wrap med__dec" data-set-ground="dia">
+    <h2 class="t-2" data-lines>Lo que definimos contigo</h2>
+    <dl class="deflist deflist--filas">
+      {decisiones.map((x) => (
+        <div>
+          <dt class="t-3">{x.t}</dt>
+          <dd>{x.d}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+
+  <section class="section" data-set-ground="noche">
+    <div class="wrap aparte">
+      <div class="aparte__head med__proceso-head">
+        <h2 class="t-2" data-lines>Cuatro pasos, de la idea a la lámpara encendida</h2>
+        <figure class="foto" data-reveal>
+          <Img k="18fd4b16" ratio={4 / 5} alt="Artesano con guantes que mide con cinta la estructura de alambre de una lámpara" sizes="(min-width: 900px) 30vw, 70vw" />
+        </figure>
+      </div>
+      <Pasos />
+    </div>
+  </section>
+
+  <section class="section" data-set-ground="noche">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="t-2" data-lines>Piezas que nacieron de un encargo</h2>
+        <a class="link" href="/proyectos/">Ver todos los proyectos</a>
+      </div>
+      <div class="med__galeria">
+        <figure class="foto" data-reveal><Img k="8a00228b" ratio={4 / 5} alt="Lámpara circular tejida de gran formato sobre un bar" sizes="(min-width: 900px) 30vw, 92vw" /></figure>
+        <figure class="foto" data-reveal><Img k="97697c5c" ratio={4 / 5} alt="Lámparas colgantes tejidas de gran formato en un restaurante de techo alto" sizes="(min-width: 900px) 30vw, 92vw" /></figure>
+        <figure class="foto" data-reveal><Img k="0e18bf1c" ratio={4 / 5} alt="Racimo de lámparas colgantes tejidas bajo un techo de madera" sizes="(min-width: 900px) 30vw, 92vw" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" data-set-ground="dia">
+    <div class="wrap aparte">
+      <div class="aparte__head">
+        <h2 class="t-1" data-lines>Cotiza tu proyecto</h2>
+        <p class="lede">Cuéntanos el espacio, las medidas y para cuándo lo necesitas. Con eso preparamos la propuesta.</p>
+        <p class="soft">También puedes visitarnos: {site.address.street}, {site.address.city}. {site.appointment}</p>
+      </div>
+      <Cotizar />
+    </div>
+  </section>
+</Base>
+
+<style is:global>
+  .med__head { display: grid; gap: 2rem; padding-bottom: clamp(2.5rem, 6vw, 5rem); }
+  .med__head h1 { max-width: 17ch; }
+  .med__intro { display: grid; gap: 1.5rem; justify-items: start; }
+  .med__foto .foto { aspect-ratio: 16 / 9; }
+  .med__dec h2 { margin-bottom: clamp(2rem, 5vw, 4rem); }
+  .med__proceso-head { gap: 2.5rem; }
+  .med__proceso-head h2 { max-width: 15ch; }
+  .med__proceso-head .foto { aspect-ratio: 4 / 5; width: min(100%, 22rem); }
+  .med__galeria { display: grid; gap: 1rem; }
+  .med__galeria .foto { aspect-ratio: 4 / 5; }
+  @media (min-width: 900px) {
+    .med__head { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); align-items: end; }
+    .med__galeria { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+    .med__galeria .foto:nth-child(2) { margin-top: 18%; }
+  }
+</style>

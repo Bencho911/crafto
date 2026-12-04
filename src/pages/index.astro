@@ -1,0 +1,456 @@
+---
+import Base from "../layouts/Base.astro";
+import Img from "../components/Img.astro";
+import Pieza from "../components/Pieza.astro";
+import Cable from "../components/Cable.astro";
+import Pasos from "../components/Pasos.astro";
+import Faq from "../components/Faq.astro";
+import { site, wa, productos, producto, coloresOrdenados, altPieza } from "../data/site";
+import { confianza, ferias, preguntas } from "../data/content";
+import { fill } from "../lib/img";
+
+const colgadas = ["cocora", "circasia", "flor", "poporo", "guatin", "quimbaya", "yarumo", "racimo"].map(producto);
+const demo = producto("cocora");
+const demoColores = coloresOrdenados(demo);
+const demoInicial = demoColores.find((c) => c.name === "Terracota") ?? demoColores[0];
+const total = productos.length;
+
+const jsonld = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  name: site.legalName,
+  url: site.url,
+  description: site.description,
+  telephone: site.phone,
+  email: site.email,
+  address: { "@type": "PostalAddress", streetAddress: site.address.street, addressLocality: site.address.city, addressRegion: site.address.region, addressCountry: "CO" },
+  openingHours: "Mo-Fr 08:00-17:00",
+  sameAs: [site.instagram],
+};
+---
+<Base ground="noche" jsonld={jsonld}>
+  <!-- 1. Portada -->
+  <section class="hero" data-hero data-set-ground="noche">
+    <div class="hero__lamp">
+      <span class="hero__glow" aria-hidden="true"></span>
+      <div class="hero__swing" data-sway="0.4">
+        <span class="hero__cable" aria-hidden="true"></span>
+        <div class="hero__disc">
+          <Img k="3c9727cd" ratio={1} alt="Lámpara circular de gran formato tejida a mano, encendida, vista desde abajo" sizes="(min-width: 900px) 44vw, 90vw" eager />
+          <span class="hero__dark" aria-hidden="true"></span>
+        </div>
+      </div>
+      <button class="cord" type="button" aria-pressed="false">
+        <span class="cord__line" aria-hidden="true"></span>
+        <span class="cord__bead" aria-hidden="true"></span>
+        <span><span class="cord__text">Encender</span><span class="sr"> la lámpara</span></span>
+      </button>
+    </div>
+    <div class="hero__copy wrap">
+      <h1 data-lines="load" data-delay="0.15">Lámparas <br />tejidas a mano <br />en el Quindío</h1>
+      <p class="lede" data-hero-fade>Iluminación de autor en fique, mimbre y yute para casas, hoteles y restaurantes.</p>
+      <div class="btns" data-hero-fade>
+        <a class="btn" href="/coleccion/">Ver la colección</a>
+        <a class="btn btn--ghost" href="/contacto/">Cotizar un proyecto</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Franja de confianza -->
+  <Cable items={confianza} label="Clientes y ferias" />
+
+  <!-- 3. Dos caminos -->
+  <section class="section caminos" data-set-ground="noche">
+    <div class="wrap">
+      <h2 class="t-2 caminos__titulo" data-lines>Elige una pieza de la colección o encarga la tuya</h2>
+      <div class="caminos__grid">
+        <a class="camino" href="/coleccion/" data-ground="dia" data-sway-hover>
+          <span class="camino__media tile">
+            <img
+              src={fill(demo.images[0].id, 800, 800)}
+              srcset={[480, 640, 800, 1000, 1254].map((w) => `${fill(demo.images[0].id, w, w)} ${w}w`).join(", ")}
+              sizes="(min-width: 800px) 44vw, 90vw"
+              width="800" height="800" loading="lazy" decoding="async" data-sway="1"
+              alt={altPieza(demo)}
+            />
+          </span>
+          <span class="camino__text">
+            <span class="t-3">De la colección</span>
+            <span>{total} piezas con el precio a la vista: colgantes, de piso, de mesa, apliques y objetos.</span>
+            <span class="btn">Ver la colección</span>
+          </span>
+        </a>
+        <a class="camino" href="/a-la-medida/" data-ground="ambar">
+          <span class="camino__media foto">
+            <Img k="c62f4df7" ratio={1} alt="Dos lámparas de mesa tejidas en fique negro sobre un fondo ámbar" sizes="(min-width: 800px) 44vw, 90vw" />
+          </span>
+          <span class="camino__text">
+            <span class="t-3">A tu medida</span>
+            <span>Diseñamos y tejemos la lámpara que tu espacio necesita: forma, tamaño, fibra y color.</span>
+            <span class="btn">Encargar una pieza</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Origen -->
+  <section class="section origen" data-set-ground="dia">
+    <div class="wrap origen__grid">
+      <h2 class="sr">Hecho a mano en Armenia, Quindío</h2>
+      <p class="origen__manifiesto" data-words>En Crafto reunimos el talento de artesanos que transforman materiales nobles en piezas con carácter, creadas para trascender el tiempo.</p>
+      <figure class="foto origen__a" data-reveal>
+        <Img k="ddceb873" ratio={4 / 5} alt="Manos de una artesana cortando una hebra de fique sobre un disco tejido" sizes="(min-width: 900px) 38vw, 90vw" data-parallax="0.06" />
+      </figure>
+      <div class="origen__col">
+        <div class="origen__texto">
+          <p class="lede">Cada lámpara empieza en una estructura de alambre que se arma y se suelda en el taller. Después viene el tejido: fique, yaré o yute, hebra por hebra, a mano.</p>
+          <p><a class="btn btn--ghost" href="/origen/">Conoce el taller</a></p>
+        </div>
+        <figure class="foto origen__b" data-reveal>
+          <Img k="403b569f" ratio={1} alt="Soldadura de un aro de alambre para la estructura de una lámpara" sizes="(min-width: 900px) 24vw, 60vw" />
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Colección: las lámparas cuelgan del borde superior -->
+  <section class="colgadas" data-set-ground="dia" data-hscroll>
+    <div class="colgadas__head wrap">
+      <h2 class="t-1" data-lines>La colección</h2>
+      <p class="colgadas__nota">
+        {total} piezas tejidas a mano. Precios con IVA incluido.{" "}
+        <a class="link" href="/coleccion/">Ver todas</a>
+      </p>
+    </div>
+    <div class="colgadas__rail" data-hscroll-track>
+      {colgadas.map((p) => <Pieza p={p} sizes="(min-width: 1024px) 56vh, 72vw" />)}
+      <a class="colgadas__fin" href="/coleccion/">
+        <span class="t-3">Ver las {total} piezas</span>
+        <span class="btn">Ir a la colección</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 6. Proyecto destacado -->
+  <section class="section destacado" data-set-ground="noche">
+    <div class="wrap destacado__grid">
+      <figure class="foto destacado__a" data-reveal>
+        <Img k="99079363" ratio={4 / 5} alt="Lámpara circular tejida de gran formato encendida sobre el bar del Hotel Intercontinental Medellín" sizes="(min-width: 900px) 46vw, 90vw" data-parallax="0.05" />
+      </figure>
+      <div class="destacado__texto">
+        <h2 class="t-2" data-lines>Hotel Intercontinental Medellín</h2>
+        <p class="lede">Un proyecto a la medida: una lámpara circular de gran formato tejida a mano y tótems de fibra en las zonas comunes del hotel.</p>
+        <p><a class="btn btn--ghost" href="/proyectos/">Ver proyectos</a></p>
+      </div>
+      <figure class="foto destacado__b" data-reveal>
+        <Img k="3c77129a" ratio={1} alt="Lámpara de piso tipo tótem en fibra natural junto a una mesa de mármol" sizes="(min-width: 900px) 26vw, 62vw" />
+      </figure>
+    </div>
+  </section>
+
+  <!-- 7. Cómo trabajamos -->
+  <section class="section proceso" data-set-ground="noche">
+    <div class="wrap aparte">
+      <div class="aparte__head proceso__head">
+        <h2 class="t-2" data-lines>Así se encarga una lámpara a tu medida</h2>
+        <p><a class="btn" href="/contacto/">Cotizar un proyecto</a></p>
+      </div>
+      <Pasos />
+    </div>
+  </section>
+
+  <!-- 8. Colores de fique -->
+  <section class="section colores" data-set-ground="dia">
+    <div class="wrap colores__grid">
+      <div class="colores__stage tile" data-colores-stage data-alt={altPieza(demo, "")} style={`--halo:${demoInicial.hex}`}>
+        <img class="is-on" src={fill(demoInicial.img, 900, 900)} width="900" height="900" alt={altPieza(demo, demoInicial.name)} loading="lazy" decoding="async" />
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="900" height="900" alt="" aria-hidden="true" />
+      </div>
+      <div class="colores__texto">
+        <h2 class="t-1" data-lines>Siete colores de fique</h2>
+        <p class="lede">El fique se trabaja en siete colores y se teje a mano. Elige el color; el tamaño también se ajusta a tu espacio.</p>
+        <fieldset class="swatches" data-colores>
+          <legend class="sr">Color del fique</legend>
+          {demoColores.map((c) => (
+            <label class="swatch" style={`--c:${c.hex}`}>
+              <input type="radio" name="fique" value={c.name} data-img={fill(c.img, 900, 900)} data-hex={c.hex} checked={c.name === demoInicial.name} autocomplete="off" />
+              <span class="swatch__dot" aria-hidden="true"></span>
+              <span class="swatch__name">{c.name}</span>
+            </label>
+          ))}
+        </fieldset>
+        <p class="soft">La de la foto es la colgante {demo.name}. <a class="link" href={`/coleccion/${demo.slug}/`}>Ver la ficha</a></p>
+      </div>
+    </div>
+    <figure class="colores__fibra wrap">
+      <div class="foto" data-reveal>
+        <Img k="5adc521f" ratio={21 / 9} alt="Madejas de fique natural apiladas" sizes="92vw" data-parallax="0.07" />
+      </div>
+      <figcaption>Madejas de fique antes del tejido.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 9. Profesionales -->
+  <section class="section pro" data-set-ground="dia">
+    <div class="wrap pro__grid">
+      <div class="pro__texto">
+        <h2 class="t-2" data-lines>Para arquitectos e interioristas</h2>
+        <p class="lede">Somos el aliado de arquitectos y diseñadores para hacer realidad sus ideas.</p>
+        <p class="prose soft">Diseñamos y desarrollamos piezas a la medida y acompañamos cada proyecto desde el concepto hasta su ejecución.</p>
+        <p><a class="btn" href="/profesionales/">Trabajar con Crafto</a></p>
+      </div>
+      <figure class="foto pro__a" data-reveal>
+        <Img k="cb5528ee" ratio={4 / 5} alt="Dos lámparas colgantes de ala ondulada sobre una mesa de madera, de noche" sizes="(min-width: 900px) 30vw, 60vw" />
+      </figure>
+      <figure class="foto pro__b" data-reveal>
+        <Img k="51db5067" ratio={1} alt="Lámpara horizontal de esferas tejidas sobre un comedor" sizes="(min-width: 900px) 22vw, 44vw" />
+      </figure>
+    </div>
+  </section>
+
+  <!-- 10. Trayectoria -->
+  <section class="section ferias" data-set-ground="noche">
+    <div class="wrap">
+      <h2 class="t-2 ferias__titulo" data-lines>Ferias y escenarios de diseño</h2>
+      <div class="ferias__lista" data-follow>
+        <ul>
+        {ferias.map((f) => (
+          <li class="feria" data-follow-row>
+            <span class="feria__thumb foto"><Img k={f.foto.k} ratio={4 / 3} alt={f.foto.alt} sizes="6rem" max={480} /></span>
+            <span class="feria__nombre t-3">{f.nombre}</span>
+            <span class="feria__lugar soft">{f.lugar}</span>
+            <span class="feria__anios num">{f.anios}</span>
+          </li>
+        ))}
+        </ul>
+        <div class="follow" aria-hidden="true">
+          {ferias.map((f) => <Img k={f.foto.k} ratio={4 / 3} alt="" sizes="24rem" max={800} />)}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Showroom -->
+  <section class="section showroom" data-set-ground="dia">
+    <div class="wrap showroom__grid">
+      <figure class="foto showroom__foto" data-reveal>
+        <Img k="82e99c6c" ratio={3 / 2} alt="El taller de Crafto: artesanos trabajando entre lámparas tejidas" sizes="(min-width: 900px) 56vw, 92vw" data-parallax="0.05" />
+      </figure>
+      <div class="showroom__texto">
+        <h2 class="t-2" data-lines>Ven a ver las lámparas encendidas</h2>
+        <address class="lede">
+          {site.address.street}<br />{site.address.city}, {site.address.region}
+        </address>
+        <p class="soft">{site.hours}<br />{site.appointment}</p>
+        <div class="btns">
+          <a class="btn" href={wa("Hola, quiero agendar una visita al showroom de Crafto")} target="_blank" rel="noopener">Agendar una visita</a>
+          <a class="btn btn--ghost" href={site.mapUrl} target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. Preguntas -->
+  <section class="section dudas" data-set-ground="dia">
+    <div class="wrap aparte aparte--corta">
+      <div class="aparte__head">
+        <h2 class="t-2" data-lines>Preguntas frecuentes</h2>
+        <p class="soft">¿No está la tuya? <a class="link" href={wa()} target="_blank" rel="noopener">Escríbenos por WhatsApp</a>.</p>
+      </div>
+      <Faq items={preguntas} />
+    </div>
+  </section>
+</Base>
+
+<style is:global>
+  /* ---------- 1. Portada ---------- */
+  .hero { position: relative; min-height: 100svh; display: grid; align-items: end; padding: calc(var(--header-h) + 2rem) 0 clamp(2rem, 6vh, 4.5rem); overflow: clip; }
+  .hero__copy { position: relative; z-index: 2; display: grid; gap: 1.5rem; justify-items: start; }
+  .hero h1 { font-size: clamp(2.55rem, 0.9rem + 6.1vw, 7rem); line-height: 0.98; letter-spacing: -0.022em; }
+  .hero .lede { max-width: 30ch; }
+  .hero__lamp { --d: min(86vw, 46svh); --cable: 9svh; position: absolute; z-index: 1; top: 0; right: -12vw; width: var(--d); }
+  .hero__swing { transform-origin: 50% 0; will-change: transform; }
+  .hero__cable { display: block; width: 1px; height: var(--cable); margin-inline: auto; background: color-mix(in oklab, var(--crema) 45%, transparent); }
+  .hero__disc { position: relative; aspect-ratio: 1; border-radius: 50%; overflow: clip; background: #120904; box-shadow: 0 0 0 1px color-mix(in oklab, var(--crema) 10%, transparent); }
+  .hero__disc img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.34); transform-origin: 50% 34%; }
+  .hero__dark { position: absolute; inset: 0; background: #120904; opacity: 0; }
+  .js .hero__dark { opacity: 0.9; }
+  .hero__glow { position: absolute; z-index: -1; left: 50%; top: calc(var(--cable) + var(--d) / 2); width: calc(var(--d) * 2.1); aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; opacity: 0; pointer-events: none;
+    background: radial-gradient(closest-side, rgb(230 146 26 / 0.32), rgb(230 146 26 / 0.12) 48%, transparent 72%); }
+  html:not(.js) .hero__glow { opacity: 1; }
+  .cord { position: absolute; left: 22%; top: calc(var(--cable) + var(--d) * 0.9); display: grid; justify-items: center; gap: 0; padding: 0 0.85rem 0.4rem; color: var(--crema); -webkit-tap-highlight-color: transparent; }
+  .cord__line { width: 1px; height: 3.4rem; background: color-mix(in oklab, var(--crema) 55%, transparent); transform-origin: 50% 0; }
+  .cord__bead { width: 0.85rem; height: 1.2rem; border-radius: 50%; background: var(--ambar); transition: transform 0.16s var(--ease-out); }
+  .cord:active .cord__bead { transform: translateY(3px); }
+  .cord__text { display: inline-block; margin-top: 0.45rem; font: 600 0.75rem/1 var(--font-text); opacity: 0.75; }
+  @media (max-width: 599px) {
+    .hero h1 br { display: none; }
+  }
+  @media (min-width: 900px) {
+    .hero__lamp { --d: min(42vw, 64svh); --cable: 12svh; right: max(1rem, calc(var(--gutter) * 0.6)); }
+    .cord { left: 72%; top: calc(var(--cable) + var(--d) * 0.92); }
+    .cord__line { height: 4.2rem; }
+  }
+
+  /* ---------- 3. Dos caminos ---------- */
+  .caminos__titulo { max-width: 18ch; margin-bottom: clamp(2.5rem, 6vw, 5rem); }
+  .caminos__grid { display: grid; gap: 1.25rem; }
+  .camino { display: grid; grid-template-rows: auto 1fr; text-decoration: none; overflow: clip; }
+  .camino__media { aspect-ratio: 5 / 4; overflow: clip; }
+  .camino__media.tile img { object-fit: contain; object-position: 50% 0; }
+  .camino__media.foto img { transition: transform 0.9s var(--ease-out); }
+  .camino__text { display: grid; gap: 0.9rem; justify-items: start; align-content: start; padding: clamp(1.5rem, 3vw, 2.5rem); }
+  .camino__text .t-3 { font-family: var(--font-display); font-weight: 300; }
+  .camino__text > span:nth-child(2) { max-width: 34ch; margin-bottom: 0.6rem; }
+  @media (hover: hover) and (pointer: fine) {
+    .camino:hover .camino__media.foto img { transform: scale(1.045); }
+    .camino:hover .tile::before { opacity: 1; }
+  }
+  @media (min-width: 800px) {
+    .caminos__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem; }
+  }
+
+  /* ---------- 4. Origen ---------- */
+  .origen__grid { display: grid; gap: clamp(2rem, 5vw, 4rem); }
+  .origen__manifiesto { font: 300 var(--step-3)/1.12 var(--font-display); letter-spacing: -0.014em; max-width: 21ch; text-wrap: balance; }
+  .origen__a { aspect-ratio: 4 / 5; }
+  .origen__col { display: grid; gap: clamp(2rem, 5vw, 4rem); }
+  .origen__texto { display: grid; gap: 1.5rem; justify-items: start; }
+  .origen__b { aspect-ratio: 1; width: 62%; justify-self: end; }
+  .foto img[data-parallax] { position: absolute; left: 0; top: -9%; width: 100%; height: 118%; }
+  @media (min-width: 900px) {
+    .origen__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); row-gap: clamp(3rem, 7vw, 6rem); align-items: start; }
+    .origen__manifiesto { grid-column: 1 / span 9; }
+    .origen__a { grid-column: 1 / span 5; }
+    .origen__col { grid-column: 7 / span 6; align-self: stretch; align-content: space-between; }
+    .origen__b { width: 52%; }
+  }
+
+  /* ---------- 5. Colección colgada ---------- */
+  .colgadas { display: flex; flex-direction: column; overflow: clip; }
+  .colgadas__rail { order: 1; display: flex; gap: 1.5vw; padding-inline: var(--side); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .colgadas__rail::-webkit-scrollbar { display: none; }
+  .colgadas__rail > * { flex: none; width: 72vw; scroll-snap-align: center; }
+  .colgadas__head { order: 2; display: grid; gap: 1rem; padding-block: clamp(2rem, 5vw, 3.5rem) clamp(3.5rem, 8vw, 6rem); }
+  .colgadas__nota { max-width: 32ch; }
+  .colgadas__fin { display: grid; align-content: center; justify-items: start; gap: 1.25rem; padding: 2rem; text-decoration: none; }
+  .colgadas__fin .t-3 { font-family: var(--font-display); font-weight: 300; max-width: 9ch; }
+  @media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+    .colgadas { height: 100svh; justify-content: space-between; }
+    .colgadas__rail { overflow: visible; scroll-snap-type: none; gap: 2.2vw; width: max-content; will-change: transform; }
+    .colgadas__rail > * { width: 56svh; }
+    .colgadas__head { grid-template-columns: 1fr auto; align-items: end; padding-block: 0 clamp(1.75rem, 4.5svh, 3.5rem); }
+    .colgadas .pieza { gap: 0.6rem; }
+  }
+  @media (min-width: 1024px) and (prefers-reduced-motion: reduce) {
+    .colgadas__rail > * { width: 26vw; }
+  }
+
+  /* ---------- 6. Proyecto destacado ---------- */
+  .destacado__grid { display: grid; gap: clamp(2rem, 5vw, 4rem); }
+  .destacado__a { aspect-ratio: 4 / 5; }
+  .destacado__b { aspect-ratio: 1; width: 62%; }
+  .destacado__texto { display: grid; gap: 1.5rem; justify-items: start; align-content: start; }
+  @media (min-width: 900px) {
+    .destacado__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: start; }
+    .destacado__a { grid-column: 1 / span 6; grid-row: 1 / span 2; }
+    .destacado__texto { grid-column: 7 / span 6; padding-left: clamp(1rem, 3vw, 3rem); padding-top: clamp(1rem, 6vw, 6rem); }
+    .destacado__b { grid-column: 9 / span 4; width: 100%; align-self: end; }
+  }
+
+  /* ---------- 7. Proceso ---------- */
+  .proceso__head { gap: 2rem; }
+  .proceso__head h2 { max-width: 14ch; }
+
+  /* ---------- 8. Colores ---------- */
+  .colores__grid { display: grid; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+  .colores__stage { width: min(100%, 78svh); justify-self: center; }
+  .colores__stage::before { opacity: 1; background: radial-gradient(circle at 50% 52%, color-mix(in oklab, var(--halo) 34%, transparent), transparent 60%); transition: none; }
+  .colores__stage img { opacity: 0; transition: opacity 0.28s ease; }
+  .colores__stage img.is-on { opacity: 1; }
+  .colores__texto { display: grid; gap: 1.5rem; justify-items: start; }
+  .colores__fibra { margin-top: clamp(4rem, 9vw, 8rem); }
+  .colores__fibra .foto { aspect-ratio: 21 / 9; }
+  @media (min-width: 900px) {
+    .colores__grid { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+  }
+
+  /* ---------- 9. Profesionales ---------- */
+  .pro__grid { display: grid; gap: clamp(1.5rem, 4vw, 3rem); }
+  .pro__texto { display: grid; gap: 1.4rem; justify-items: start; align-content: center; }
+  .pro__texto h2 { max-width: 12ch; }
+  .pro__a { aspect-ratio: 4 / 5; }
+  .pro__b { aspect-ratio: 1; width: 60%; justify-self: end; }
+  @media (min-width: 900px) {
+    .pro__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: end; }
+    .pro__texto { grid-column: 1 / span 5; align-self: center; }
+    .pro__a { grid-column: 7 / span 3; }
+    .pro__b { grid-column: 10 / span 3; width: 100%; margin-bottom: -22%; }
+  }
+
+  /* ---------- 10. Ferias ---------- */
+  .ferias__titulo { max-width: 14ch; margin-bottom: clamp(2.5rem, 6vw, 5rem); }
+  .ferias__lista { position: relative; border-top: 1px solid var(--line); }
+  .feria { display: grid; grid-template-columns: 5.5rem 1fr; gap: 0.3rem 1.25rem; align-items: center; padding-block: 1.4rem; border-bottom: 1px solid var(--line); }
+  .feria__thumb { grid-row: 1 / span 3; aspect-ratio: 4 / 3; }
+  .feria__nombre { font-family: var(--font-display); font-weight: 300; padding-top: 0.12em; }
+  .follow { display: none; }
+  @media (min-width: 900px) {
+    .feria { grid-template-columns: minmax(0, 6fr) minmax(0, 3fr) minmax(0, 3fr); gap: 2rem; padding-block: 1.9rem; transition: padding-left 0s; }
+    .feria__anios { justify-self: end; }
+    .feria__thumb { display: none; }
+  }
+  @media (min-width: 900px) and (hover: hover) and (pointer: fine) {
+    .feria__nombre, .feria__lugar, .feria__anios { transition: opacity 0.25s ease, transform 0.45s var(--ease-out); }
+    .ferias__lista:hover .feria:not(:hover) > * { opacity: 0.4; }
+    .feria:hover .feria__nombre { transform: translateX(1rem); }
+    .follow { display: block; position: absolute; z-index: 3; left: 0; top: 0; width: 22rem; aspect-ratio: 4 / 3; pointer-events: none; opacity: 0; scale: 0.94; transition: opacity 0.25s ease, scale 0.35s var(--ease-out); overflow: clip; }
+    .follow.is-on { opacity: 1; scale: 1; }
+    .follow img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.2s ease; }
+    .follow img.is-on { opacity: 1; }
+  }
+  @media (min-width: 900px) and (hover: none) {
+    .feria { grid-template-columns: 7rem minmax(0, 6fr) minmax(0, 3fr) minmax(0, 3fr); }
+    .feria__thumb { display: block; grid-row: auto; }
+  }
+
+  /* ---------- 11. Showroom ---------- */
+  .showroom__grid { display: grid; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+  .showroom__foto { aspect-ratio: 3 / 2; }
+  .showroom__texto { display: grid; gap: 1.4rem; justify-items: start; }
+  .showroom__texto h2 { max-width: 13ch; }
+  @media (min-width: 900px) {
+    .showroom__grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  }
+
+</style>
+
+<script>
+  /* Colores de fique: cambia la foto con un fundido corto y tiñe el halo */
+  const stage = document.querySelector<HTMLElement>("[data-colores-stage]");
+  const grupo = document.querySelector<HTMLElement>("[data-colores]");
+  if (stage && grupo) {
+    const capas = Array.from(stage.querySelectorAll("img"));
+    let actual = 0;
+    let turno = 0;
+    const elegir = (input: HTMLInputElement) => {
+      const src = input.dataset.img!;
+      const mio = ++turno;
+      const pre = new Image();
+      pre.onload = () => {
+        if (mio !== turno) return;          // llegó tarde: ya se eligió otro color
+        const sig = 1 - actual;
+        capas[sig].src = src;
+        capas[sig].classList.add("is-on");
+        capas[actual].classList.remove("is-on");
+        capas[actual].alt = "";
+        capas[sig].alt = stage.dataset.alt + ", color " + input.value.toLowerCase();
+        actual = sig;
+        stage.style.setProperty("--halo", input.dataset.hex!);
+      };
+      pre.src = src;
+    };
+    grupo.addEventListener("change", (e) => elegir(e.target as HTMLInputElement));
+  }
+</script>

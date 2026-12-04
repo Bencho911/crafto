@@ -1,0 +1,101 @@
+---
+import Base from "../layouts/Base.astro";
+import Img from "../components/Img.astro";
+import Cotizar from "../components/Cotizar.astro";
+import { proyectos } from "../data/content";
+import { fibras, productos, site, wa } from "../data/site";
+import { m } from "../lib/img";
+
+const estudios = proyectos.filter((p) => ["vivelo", "obando", "corredor"].includes(p.id));
+const ofrecemos = [
+  { t: "Piezas a la medida", d: "Ajustamos forma, tamaño, fibra y color a tu diseño, o desarrollamos una pieza nueva desde tu concepto." },
+  { t: "Acompañamiento de principio a fin", d: "Trabajamos contigo desde el concepto hasta la ejecución, cuidando que el resultado refleje la visión del proyecto." },
+  { t: `${productos.length} piezas de catálogo`, d: `Colgantes, de piso, de mesa y apliques con medidas, materiales y precio publicados. El fique viene en ${fibras.length} colores.` },
+  { t: "Showroom en Armenia", d: `Puedes ver las piezas encendidas en ${site.address.street}. ${site.appointment}` },
+];
+---
+<Base
+  title="Para arquitectos e interioristas"
+  description="Crafto es aliado de arquitectos y diseñadores: lámparas tejidas a mano a la medida, con acompañamiento desde el concepto hasta la ejecución."
+  ground="dia"
+  image={m("cb5528ee").id}
+>
+  <header class="wrap page-top prof__head" data-set-ground="dia">
+    <h1 class="t-1" data-lines="load">Para arquitectos e interioristas</h1>
+    <div class="prof__intro">
+      <p class="lede">Somos el aliado de arquitectos y diseñadores para hacer realidad sus ideas.</p>
+      <div class="btns">
+        <a class="btn" href="#cotizar">Hablar de un proyecto</a>
+        <a class="btn btn--ghost" href="/coleccion/">Ver la colección</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap prof__fotos">
+    <figure class="foto" data-reveal><Img k="cb5528ee" ratio={4 / 5} alt="Dos lámparas colgantes de ala ondulada sobre una mesa de madera, de noche" sizes="(min-width: 900px) 44vw, 92vw" eager data-parallax="0.05" /></figure>
+    <figure class="foto" data-reveal><Img k="81a3e73b" ratio={1} alt="Lámparas de piso cónicas tejidas en una sala con sillas de mimbre" sizes="(min-width: 900px) 30vw, 60vw" /></figure>
+  </div>
+
+  <section class="section wrap" data-set-ground="dia">
+    <h2 class="t-2 prof__titulo" data-lines>Lo que encuentras al trabajar con Crafto</h2>
+    <dl class="deflist deflist--filas">
+      {ofrecemos.map((x) => (
+        <div>
+          <dt class="t-3">{x.t}</dt>
+          <dd>{x.d}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+
+  <section class="section" data-set-ground="noche">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="t-2" data-lines>Estudios con los que hemos trabajado</h2>
+        <a class="link" href="/proyectos/">Ver todos los proyectos</a>
+      </div>
+      <div class="prof__estudios">
+        {estudios.map((e) => (
+          <article>
+            <figure class="foto" data-reveal><Img k={e.fotos[0].k} ratio={4 / 5} alt={e.fotos[0].alt} sizes="(min-width: 900px) 30vw, 92vw" /></figure>
+            <h3 class="t-3">{e.nombre}</h3>
+            <p class="soft">{e.texto}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" data-set-ground="dia">
+    <div class="wrap aparte">
+      <div class="aparte__head">
+        <h2 class="t-1" data-lines>Cuéntanos el proyecto</h2>
+        <p class="lede">Planos, referencias, medidas o solo la idea: con eso empezamos.</p>
+        <p class="soft">Si prefieres hablar, <a class="link" href={wa("Hola, soy arquitecto/a y quiero hablar de un proyecto con Crafto")} target="_blank" rel="noopener">escríbenos por WhatsApp</a>.</p>
+      </div>
+      <Cotizar />
+    </div>
+  </section>
+</Base>
+
+<style is:global>
+  .prof__head { display: grid; gap: 2rem; padding-bottom: clamp(2.5rem, 6vw, 5rem); }
+  .prof__head h1 { max-width: 12ch; }
+  .prof__intro { display: grid; gap: 1.5rem; justify-items: start; }
+  .prof__fotos { display: grid; gap: 1rem; }
+  .prof__fotos .foto:first-child { aspect-ratio: 4 / 5; }
+  .prof__fotos .foto:last-child { aspect-ratio: 1; width: 62%; justify-self: end; }
+  .prof__titulo { max-width: 16ch; margin-bottom: clamp(2rem, 5vw, 4rem); }
+  .prof__estudios { display: grid; gap: 3rem 1.5rem; }
+  .prof__estudios article { display: grid; gap: 0.75rem; align-content: start; }
+  .prof__estudios .foto { aspect-ratio: 4 / 5; margin-bottom: 0.75rem; }
+  .prof__estudios h3 { font-family: var(--font-display); font-weight: 300; }
+  @media (min-width: 900px) {
+    .prof__head { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: end; }
+    .prof__fotos { grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: end; }
+    .prof__fotos .foto:first-child { grid-column: 1 / span 6; }
+    .prof__fotos .foto:last-child { grid-column: 8 / span 4; width: 100%; margin-bottom: 12%; }
+    .prof__estudios { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .prof__estudios article:nth-child(2) { margin-top: 18%; }
+  }
+</style>

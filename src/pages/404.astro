@@ -1,0 +1,58 @@
+---
+import Base from "../layouts/Base.astro";
+import { wa } from "../data/site";
+---
+<Base title="Esta página no existe" ground="noche" noindex>
+  <section class="wrap page-top nf">
+    <button class="nf__cuerda" type="button" aria-pressed="false">
+      <span class="nf__hilo" aria-hidden="true"></span>
+      <span class="nf__texto">Encender la luz</span>
+    </button>
+    <h1 class="t-1" data-lines="load">Esta página no existe</h1>
+    <p class="lede">Es posible que la dirección haya cambiado con el sitio nuevo. Desde aquí llegas a todo.</p>
+    <div class="btns">
+      <a class="btn" href="/coleccion/">Ver la colección</a>
+      <a class="btn btn--ghost" href="/">Ir al inicio</a>
+      <a class="link" href={wa("Hola, estaba buscando una página en el sitio de Crafto y no la encontré")} target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    </div>
+  </section>
+</Base>
+
+<style is:global>
+  .nf { position: relative; display: grid; gap: 1.75rem; justify-items: start; align-content: center; min-height: 86svh; padding-bottom: clamp(4rem, 10vw, 8rem); }
+  .nf h1 { max-width: 12ch; }
+  /* Cordón: cuelga del borde superior y enciende o apaga la página */
+  /* A la derecha, en el hueco que dejan el botón «Menú» o, en escritorio, el botón de cotizar */
+  .nf__cuerda { position: absolute; top: 0; right: 3.9rem; display: grid; justify-items: center; gap: 0.6rem; min-width: 2.75rem; padding: 0 0.5rem 0.5rem; cursor: pointer; color: var(--fg); -webkit-tap-highlight-color: transparent; }
+  .nf__hilo { position: relative; display: block; width: 1px; height: clamp(9rem, 30svh, 17rem); background: currentColor; opacity: 0.55; transform-origin: 50% 0; }
+  .nf__hilo::after { content: ""; position: absolute; left: 50%; bottom: -0.55rem; width: 0.7rem; height: 1.1rem; border-radius: 999px; background: var(--accent); transform: translateX(-50%); }
+  .nf__texto { margin-top: 0.7rem; font: 600 var(--step--1)/1.2 var(--font-text); writing-mode: vertical-rl; }
+  .nf__cuerda:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  @media (max-width: 640px) {
+    .nf__hilo { height: 5.5rem; }
+  }
+  @media (min-width: 1080px) {
+    .nf__cuerda { right: 10rem; }
+  }
+</style>
+
+<script>
+  import gsap from "gsap";
+
+  const cuerda = document.querySelector<HTMLButtonElement>(".nf__cuerda");
+  const hilo = cuerda?.querySelector<HTMLElement>(".nf__hilo");
+  const texto = cuerda?.querySelector<HTMLElement>(".nf__texto");
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  cuerda?.addEventListener("click", () => {
+    const encendida = document.body.dataset.ground === "dia";
+    document.body.dataset.ground = encendida ? "noche" : "dia";
+    cuerda.setAttribute("aria-pressed", String(!encendida));
+    if (texto) texto.textContent = encendida ? "Encender la luz" : "Apagar la luz";
+    if (hilo && !reduce) {
+      gsap.timeline()
+        .to(hilo, { scaleY: 1.18, duration: 0.12, ease: "power2.out" })
+        .to(hilo, { scaleY: 1, duration: 0.7, ease: "elastic.out(1, 0.35)" });
+    }
+  });
+</script>

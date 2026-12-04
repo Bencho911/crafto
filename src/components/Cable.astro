@@ -1,0 +1,36 @@
+---
+/*
+  Franja en movimiento: un cable con cuentas, como los cables decorativos de madera y vidrio
+  que vende la marca (rombo, óvalo, esfera, lenteja, lágrima, plato).
+*/
+interface Props { items: string[]; label: string }
+const { items, label } = Astro.props;
+const cuentas = [
+  '<path d="M10 1 19 13 10 25 1 13z"/>',
+  '<ellipse cx="10" cy="13" rx="6.5" ry="11.5"/>',
+  '<circle cx="10" cy="13" r="8.5"/>',
+  '<ellipse cx="10" cy="13" rx="9.5" ry="5"/>',
+  '<path d="M10 1c4 6 8 10 8 15a8 8 0 0 1-16 0c0-5 4-9 8-15z"/>',
+  '<rect x="0.5" y="9.5" width="19" height="7" rx="3.5"/>',
+];
+---
+<div class="cable">
+  <h2 class="sr">{label}</h2>
+  <div class="cable__track">
+    {[0, 1].map((g) => (
+      <ul class="cable__group" aria-hidden={g === 1 ? "true" : undefined}>
+        {items.map((t, i) => (
+          <li class="cable__item">
+            <svg viewBox="0 0 20 26" aria-hidden="true" set:html={cuentas[i % cuentas.length]} />
+            {t}
+          </li>
+        ))}
+      </ul>
+    ))}
+  </div>
+</div>
+
+<style>
+  .cable__item { padding-left: 0.1rem; }
+  .cable__item svg { left: 0.1rem; }
+</style>

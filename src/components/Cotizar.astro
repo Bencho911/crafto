@@ -1,0 +1,108 @@
+---
+/*
+  Formulario de cotización. No guarda ni envía datos a ningún servidor: arma el mensaje y lo abre
+  en WhatsApp (o en el correo) para que la persona lo envíe desde su propia cuenta.
+*/
+import { site } from "../data/site";
+interface Props { pieza?: string; id?: string }
+const { pieza = "", id = "cotizar" } = Astro.props;
+---
+<form class="form" id={id} data-cotizar data-tel={site.phoneE164} data-mail={site.email} novalidate>
+  <div class="field">
+    <label for={`${id}-nombre`}>Tu nombre</label>
+    <input id={`${id}-nombre`} name="nombre" type="text" autocomplete="name" required aria-describedby={`${id}-nombre-e`} />
+    <p class="error" id={`${id}-nombre-e`} aria-live="polite"></p>
+  </div>
+  <div class="form__two">
+    <div class="field">
+      <label for={`${id}-tipo`}>¿Para qué espacio?</label>
+      <select id={`${id}-tipo`} name="tipo">
+        <option>Mi casa</option>
+        <option>Hotel</option>
+        <option>Restaurante o café</option>
+        <option>Proyecto de arquitectura o interiorismo</option>
+        <option>Otro</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for={`${id}-ciudad`}>Ciudad</label>
+      <input id={`${id}-ciudad`} name="ciudad" type="text" autocomplete="address-level2" />
+    </div>
+  </div>
+  <div class="field">
+    <label for={`${id}-pieza`}>Pieza que te interesa (opcional)</label>
+    <input id={`${id}-pieza`} name="pieza" type="text" value={pieza} placeholder="Por ejemplo: Cocora, color terracota" />
+  </div>
+  <div class="field">
+    <label for={`${id}-mensaje`}>Cuéntanos la idea</label>
+    <textarea id={`${id}-mensaje`} name="mensaje" required aria-describedby={`${id}-mensaje-e`} placeholder="Medidas del espacio, cantidad de lámparas, fecha en que las necesitas"></textarea>
+    <p class="error" id={`${id}-mensaje-e`} aria-live="polite"></p>
+  </div>
+  <div class="field">
+    <label class="check">
+      <input type="checkbox" name="autorizo" required aria-describedby={`${id}-autorizo-e`} />
+      <span>Autorizo a Crafto a usar estos datos para responder mi solicitud, según la <a class="link" href="/politica-de-datos/">política de tratamiento de datos</a>.</span>
+    </label>
+    <p class="error" id={`${id}-autorizo-e`} aria-live="polite"></p>
+  </div>
+  <div class="btns">
+    <button class="btn" type="submit" value="whatsapp">Enviar por WhatsApp</button>
+    <button class="btn btn--ghost" type="submit" value="correo">Enviar por correo</button>
+  </div>
+  <p class="small soft">Se abre WhatsApp o tu correo con el mensaje listo. Respondemos en horario de oficina: {site.hours.toLowerCase()}</p>
+</form>
+
+<style>
+  .form__two { display: grid; gap: 1.6rem; }
+  @media (min-width: 640px) { .form__two { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; } }
+  .field input::placeholder, .field textarea::placeholder { color: var(--soft); opacity: 0.7; }
+  .field .error:empty { display: none; }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLFormElement>("form[data-cotizar]").forEach((form) => {
+    /* Si la página llega con ?pieza=…, se deja escrita en el campo */
+    const desdeUrl = new URLSearchParams(location.search).get("pieza");
+    const campoPieza = form.elements.namedItem("pieza") as HTMLInputElement | null;
+    if (desdeUrl && campoPieza && !campoPieza.value) campoPieza.value = desdeUrl.slice(0, 120);
+
+    const mensajes: Record<string, string> = {
+      nombre: "Escribe tu nombre para saber a quién responder.",
+      mensaje: "Cuéntanos qué necesitas: con dos líneas basta.",
+      autorizo: "Marca la casilla para que podamos responderte.",
+    };
+    const marcar = (nombre: string, mal: boolean) => {
+      const el = form.elements.namedItem(nombre) as HTMLInputElement;
+      const err = document.getElementById(`${form.id}-${nombre}-e`);
+      el.setAttribute("aria-invalid", String(mal));
+      if (err) err.textContent = mal ? mensajes[nombre] : "";
+      return mal;
+    };
+    form.addEventListener("input", (e) => {
+      const el = e.target as HTMLInputElement;
+      if (el.name in mensajes && el.getAttribute("aria-invalid") === "true") marcar(el.name, el.type === "checkbox" ? !el.checked : !el.value.trim());
+    });
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const d = new FormData(form);
+      const v = (k: string) => String(d.get(k) || "").trim();
+      const errores = [marcar("nombre", !v("nombre")), marcar("mensaje", !v("mensaje")), marcar("autorizo", !d.get("autorizo"))];
+      if (errores.some(Boolean)) {
+        (form.querySelector('[aria-invalid="true"]') as HTMLElement | null)?.focus();
+        return;
+      }
+      const lineas = [
+        `Hola, soy ${v("nombre")}.`,
+        `Espacio: ${v("tipo")}${v("ciudad") ? " en " + v("ciudad") : ""}.`,
+        v("pieza") ? `Pieza de interés: ${v("pieza")}.` : "",
+        v("mensaje"),
+      ].filter(Boolean);
+      const via = (e.submitter as HTMLButtonElement | null)?.value;
+      if (via === "correo") {
+        location.href = `mailto:${form.dataset.mail}?subject=${encodeURIComponent("Cotización Crafto")}&body=${encodeURIComponent(lineas.join("\n"))}`;
+      } else {
+        window.open(`https://wa.me/${form.dataset.tel}?text=${encodeURIComponent(lineas.join("\n"))}`, "_blank", "noopener");
+      }
+    });
+  });
+</script>

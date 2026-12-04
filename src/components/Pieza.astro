@@ -1,0 +1,50 @@
+---
+/* Tarjeta de una pieza de la colección. La foto «cuelga»: en las colgantes se mece con el scroll. */
+import { fill } from "../lib/img";
+import { portada, textoPrecio, coloresOrdenados, altPieza, type Producto } from "../data/site";
+
+interface Props {
+  p: Producto;
+  sizes?: string;
+  eager?: boolean;
+  morph?: boolean;   // la foto viaja a la ficha al navegar
+}
+const { p, sizes = "(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 46vw", eager = false, morph = true } = Astro.props;
+const id = portada(p);
+const ws = [240, 360, 480, 640, 800];
+const colores = coloresOrdenados(p);
+---
+<a class="pieza" href={`/coleccion/${p.slug}/`} data-sway-hover data-type={p.type} data-stock={p.inStock ? "1" : "0"}>
+  <span class="tile" style={morph ? `view-transition-name: pieza-${p.slug}` : undefined}>
+    <img
+      src={fill(id, 480, 480)}
+      srcset={ws.map((w) => `${fill(id, w, w)} ${w}w`).join(", ")}
+      sizes={sizes}
+      width="640"
+      height="640"
+      alt={altPieza(p)}
+      loading={eager ? "eager" : "lazy"}
+      decoding="async"
+      data-sway={p.type === "colgante" ? "1" : undefined}
+    />
+    {p.inStock && <span class="pieza__flag">Entrega inmediata</span>}
+    {p.unavailable && <span class="pieza__flag">No disponible</span>}
+  </span>
+  <span>
+    <span class="pieza__name">{p.name}</span>
+    <span class="pieza__meta">
+      <span>{p.typeLabel}</span>
+      <span class="num">{textoPrecio(p)}</span>
+    </span>
+    {colores.length > 0 && (
+      <span class="dots" style="margin-top: 0.6rem;" aria-label={`Disponible en ${colores.length} colores`} role="img">
+        {colores.map((c) => <i style={`--c:${c.hex}`} />)}
+      </span>
+    )}
+  </span>
+</a>
+
+<style>
+  .pieza > span:last-child { display: grid; }
+  .pieza__name { display: block; }
+</style>
